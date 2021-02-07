@@ -2,13 +2,13 @@
 
 <sup> Copy/paste the top row and fill in the stuff. If you're working on a task, add it to the notes. </sup>
 
-| Priority | Sprint | User Story | Task Title | Task Description | Estimated Hours | Status | Notes |
+| Pri- ority | Sprint | User Story | Task Title | Task Description | Estimated Hours | Status | Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | 1 | As a user, how would I expect the classes to work? | Decide on Code Structure | Discuss design options | 2 | In Progress | Open an issues thread |
-| 2 | 1 | As a developer, how would I expect NNs to work? | Implement NN class | Implement NN class using decided structure | 3 | In Progress | _ |
-| 2 | 1 | _ | Implement Node class | Implement Node class using decided structure | 4 | In Progress | _ |
-| 2 | 1 | _ | Implement DeepNN class | Implement Deep NN class using decided structure | 3 | In Progress | _ |
-| 2 | 1 | _ | Implement Layer class | Implement Layer class using decided structure | 4 | In Progress | _ |
+| 1 | 1 | As a user, how would I expect the classes to work? | Decide on Code Structure | Discuss design options | 3 | In Progress | Open an issues thread |
+| 2 | 1 | As a developer, how would I expect NNs to work? | Implement NN class | Implement NN class using decided structure | 5 | In Progress | _ |
+| 2 | 1 | _ | Implement Node class | Implement Node class using decided structure | 6 | In Progress | _ |
+| 2 | 1 | _ | Implement DeepNN class | Implement Deep NN class using decided structure | 5 | In Progress | _ |
+| 2 | 1 | _ | Implement Layer class | Implement Layer class using decided structure | 6 | In Progress | _ |
 | 3 | 1 | As a user, how would I like the documentation to be? | Start formatting github wiki | Work on wiki format | 1 | In Progress | _ |
 | 4 | 1 | _ | Start filling in the github wiki | _ | 5 | In Progress | How to install, start running, etc. |
 | 2 | 2 | As a user, what options would I want? | Collect math functions used for feed-forward propagation | Find functions such as ReLu used during feed-forward propagation | 3 | Future | _ |
