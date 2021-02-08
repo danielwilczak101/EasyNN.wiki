@@ -6,9 +6,9 @@ EasyAI is a Django based web application used to provide a web interface to usin
 ### [Getting Started Guide](#)
 Here you can learn all about the basics of getting started with EasyNN.
 * [Downloading Python](#)
-* [Pip Installing](#)
-* [Importing EasyNN](#)
-* [EasyNN Example](#)
+* [Pip Installing Django](#)
+* [Downloading site](#)
+* [Establish Localhost](#)
 
 ### [Basic Setup](#)
 Here you can learn about all the different ways you can change basic setup configuration of EasyAI.
