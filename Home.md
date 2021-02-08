@@ -4,7 +4,7 @@
 EasyNN is a python package designed to provide an easy-to-use Neural Network. The package is designed to work right out of the box, while also allowing the user to customize features as they see fit. 
 
 ## [Sprint / Product backlog](https://github.com/danielwilczak101/EasyNN/projects)
-The sprint and product backlog can be found using the link above.
+The sprint and product backlog can be found using the link above or below.
 
 * [Product Backlog](https://github.com/danielwilczak101/EasyNN/projects/6)
 * [Sprint 1](https://github.com/danielwilczak101/EasyNN/projects/8)
