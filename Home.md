@@ -10,5 +10,5 @@ Here you can learn all about the basics of getting started with EasyNN.
 * [Importing EasyNN](#)
 * [EasyNN Example](#)
 
-### [Basic Setup](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup)
+### [Basic Setup](#)
 Here you can learn about all the different ways you can change basic setup configuration of EasyNN.
