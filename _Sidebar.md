@@ -1,14 +1,9 @@
-## [Home](https://github.com/danielwilczak101/EasyGA/wiki)
+## [Home](https://github.com/danielwilczak101/EasyNN/wiki)
 ### EasyNN
 * [Getting Started Guide](#)
 
 ### Basic Setup
   * [Attributes](#)
-  * [Types of NN](#)
-  * [Fitness](#)
-  * [Ways to Run](#)
-  * [Ways to Print](#)
-  * [Graph Data](#)
 
 ### Engineering Notebooks
 
