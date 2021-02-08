@@ -13,7 +13,7 @@
   * [Sprint 4](https://github.com/danielwilczak101/EasyNN/projects/10)
 
 ### Engineering Notebooks
-  * [Nathan Rose](#)
-  * [Jack Nguyen](#)
-  * [Liam Kehoe](#)
+  * [Nathan Rose](https://github.com/danielwilczak101/EasyNN/wiki/Nathan-Rose-log)
+  * [Jack Nguyen](https://github.com/danielwilczak101/EasyNN/wiki/Jack-Nguyen-log)
+  * [Liam Kehoe](https://github.com/danielwilczak101/EasyNN/wiki/Liam-Kehoe-log)
   * [Raymond (Sky) Kwasneski](https://github.com/danielwilczak101/EasyNN/wiki/Raymond-(Sky)-Kwasneski-EN)
