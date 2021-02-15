@@ -1,19 +1,41 @@
-2/04: Discussed overall code structure in lab.
+### 2/04/21
 
-2/05: Filled out comment in [issue thread](https://github.com/danielwilczak101/EasyNN/issues/1).
+- Discussed overall code structure in lab.
 
-2/07: Skimmed through reading material. Made list of tasks to do.
+### 2/05/21
 
-2/08: Added list of tasks to [Projects](https://github.com/danielwilczak101/EasyNN/projects).
+- Filled out comment in [issue thread](https://github.com/danielwilczak101/EasyNN/issues/1).
 
-2/09: Discussed overall code structure in lab.
+### 2/07/21
 
-2/10: Worked on SRS document.
+- Skimmed through reading material. Made list of tasks to do.
 
-2/11: Discussed overall code structure in lab.
+### 2/08/21
 
-2/12: Implemented NeuralNetwork side.
+- Added list of tasks to [Projects](https://github.com/danielwilczak101/EasyNN/projects).
 
-2/13: Worked on NeuralNetwork back-propagation.
+### 2/09/21
 
-2/14: Worked on NeuralNetwork back-propagation and Point modifications for scalar values and back-propagation.
+- Discussed overall code structure in lab.
+
+### 2/10/21
+
+- Worked on SRS document.
+
+### 2/11/21
+
+- Discussed overall code structure in lab.
+
+### 2/12/21
+
+- Implemented NeuralNetwork side.
+
+### 2/13/21
+
+- Worked on NeuralNetwork back-propagation.
+
+### 2/14/21
+
+- Worked on NeuralNetwork back-propagation.
+- Worked on Point back-propagation.
+- Worked on Point modifications for scalar values.
