@@ -13,3 +13,7 @@
 2/11: Discussed overall code structure in lab.
 
 2/12: Implemented NeuralNetwork side.
+
+2/13: Worked on NeuralNetwork back-propagation.
+
+2/14: Worked on NeuralNetwork back-propagation and Point modifications for scalar values and back-propagation.
