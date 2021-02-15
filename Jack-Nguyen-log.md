@@ -8,7 +8,8 @@
 
 ### 2/07/21
 
-- Skimmed through reading material. Made list of tasks to do.
+- Skimmed through reading material.
+- Made list of tasks to do.
 
 ### 2/08/21
 
