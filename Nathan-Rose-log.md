@@ -6,6 +6,6 @@ I forgot to use this up until this point, but prior to this I worked with Jack a
 
 Create the base code that can do a forward pass of the Neural Network(aka the easy part)
 
-### 2/14
+### 2/16
 
 Created the base code for back Propogation for a dense layer
