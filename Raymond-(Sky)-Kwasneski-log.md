@@ -6,3 +6,6 @@ Research neural networks (page 21).
 
 ### 2/11/2021
 Create "Getting Started" page.
+
+### 2/18/2021
+Add content to SDD in section(s) 1.2.2, 1.2.3.
