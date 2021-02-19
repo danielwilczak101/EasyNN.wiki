@@ -46,5 +46,5 @@ mnist.random_image()
 ```bash
 Downloading MNIST dataset:
 [################################] 56148/56149 - 00:00:02
-<img src="https://github.com/danielwilczak101/EasyNN/blob/media/images/example_number_2.png">
 ```
+<img src="https://github.com/danielwilczak101/EasyNN/blob/media/images/example_number_2.png">
