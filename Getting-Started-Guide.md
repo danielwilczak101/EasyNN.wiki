@@ -44,5 +44,6 @@ mnist.random_image()
 
 ### Output
 ```bash
-
+Downloading MNIST dataset:
+[################################] 56148/56149 - 00:00:02
 ```
