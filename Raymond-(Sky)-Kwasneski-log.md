@@ -9,3 +9,6 @@ Create "Getting Started" page.
 
 ### 2/18/2021
 Add content to SDD in section(s) 1.2.2, 1.2.3.
+
+### 2/23/2021
+Made a tensor initialization function.
