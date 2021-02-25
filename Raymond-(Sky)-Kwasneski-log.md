@@ -12,3 +12,6 @@ Add content to SDD in section(s) 1.2.2, 1.2.3.
 
 ### 2/23/2021
 Made a tensor initialization function.
+
+### 2/25/2021
+Made a tensor operation function.
