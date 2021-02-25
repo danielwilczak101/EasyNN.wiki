@@ -40,3 +40,15 @@
 - Worked on NeuralNetwork back-propagation.
 - Worked on Point back-propagation.
 - Worked on Point modifications for scalar values.
+
+### 2/19/21
+
+- Worked on setting up the Tensor class.
+
+### 2/20/21
+
+- Implemented Tensor indexing.
+
+### 2/21/21
+
+- Worked on backlog management and planning tasks.
