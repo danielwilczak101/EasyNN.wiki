@@ -15,3 +15,6 @@ Made a tensor initialization function.
 
 ### 2/25/2021
 Made a tensor operation function.
+
+### 3/30/2021
+Made the component-wise function.
