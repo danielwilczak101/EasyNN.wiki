@@ -18,3 +18,6 @@ Made a tensor operation function.
 
 ### 3/30/2021
 Made the component-wise function.
+
+### 4/8/2021
+Made the activation functions.
