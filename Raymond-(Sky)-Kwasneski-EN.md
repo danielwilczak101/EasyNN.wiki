@@ -21,3 +21,6 @@ Made the component-wise function.
 
 ### 4/8/2021
 Made the activation functions.
+
+### 4/11/2021
+Added the derivatives of the activation functions.
