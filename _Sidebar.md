@@ -5,6 +5,6 @@
 
 ### Datasets
   * [MNIST Numbers](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers)
-  * [CIFAR](#)
+  * [CIFAR](https://github.com/danielwilczak101/EasyNN/wiki/CIFAR)
 
 
