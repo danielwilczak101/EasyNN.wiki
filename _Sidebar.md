@@ -6,7 +6,7 @@
   * [Attributes](#)
 
 ### Datasets
-  * [Number MNIST](#)
+  * [MNIST Numbers](#)
   * [CIFAR](#)
 
 
