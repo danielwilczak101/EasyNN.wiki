@@ -1,0 +1,1 @@
+This is where we will talk about how the CIFAR data set will work
