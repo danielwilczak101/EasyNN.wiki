@@ -1,3 +1,9 @@
+### Dataset features:
+* Show images from the MNIST dataset.  
+* Be able to upload your own number images.  
+* Compare your image to a dataset image. This will show the user how different they are so you can make adjustments.  
+* Filter images given by the user.  
+
 ### User code:
 This is what the user will see when we use the networks.
 
