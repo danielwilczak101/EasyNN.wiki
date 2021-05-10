@@ -1,4 +1,5 @@
 ### Dataset features:
+* Download the numpy mnist datasets when calling images,labels
 * Show images from the MNIST dataset.  
 * Be able to test your own number images.  
 * Show the users image when scaled to 28x28.
