@@ -6,7 +6,7 @@
   * [Attributes](#)
 
 ### Datasets
-  * [MNIST Numbers](#)
+  * [MNIST Numbers](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers)
   * [CIFAR](#)
 
 
