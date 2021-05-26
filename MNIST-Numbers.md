@@ -7,7 +7,7 @@
 * Filter images given by the user to make them similar to the datasets images.  
 
 
-### Current code:
+### CURRENT CODE:
 How the current code works for the user. 
 ```Python
 from examples.mnist import images, labels, show, model
