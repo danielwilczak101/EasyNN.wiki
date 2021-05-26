@@ -52,8 +52,9 @@ Epoch 4/4
 The model believes its a: 5
 ```
   
-Processed image:  
-<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/processed_4.png" />  
+Pre-Processed / Processed image:  
+<img width="400px" align="left" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/processed_4.png" />  
+<img width="400px" align="left" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/processed_4.png" />  
 Dataset image:  
 <img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dataset_5.png" />  
 
