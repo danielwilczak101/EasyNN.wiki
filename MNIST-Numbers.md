@@ -10,16 +10,21 @@
 ### CURRENT CODE:
 How the current code works for the user. 
 ```Python
-from examples.mnist import images, labels, show, model
+from examples.mnist import images, labels, show, model, preprocess_input
 
-#print(images[0])
-#print(labels[0])
+# Process my image so its size is  28x28 and in the correct greyscale values.
+my_image = preprocess_input("examples/images/four.jpg")
 
-# Model tells me what the image is.
-model(images[2])
+# Model tells me what my image is.
+model(my_image)
 
-# Plots the image and label
-show(images[2],labels[2])
+show(my_image)
+
+
+# Model tells me what the image in thedataset is.
+model(images[0])
+
+show(images[0],labels[0])
 ```
 
 ### Output:
