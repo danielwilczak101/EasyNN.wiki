@@ -41,7 +41,7 @@ Epoch 4/4
 1875/1875 [==============================] - 1s 692us/step - loss: 0.0896 - accuracy: 0.9730 - val_loss: 11.0361 - val_accuracy: 0.9772
 
 The model believes its a: 4
-
+```
 [image goes here]
 
 ### User code:
