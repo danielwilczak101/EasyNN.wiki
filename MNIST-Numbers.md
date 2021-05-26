@@ -32,22 +32,30 @@ show(images[0],labels[0])
 Beginning dataset download:
 100% [........................................................................] 11490434 / 11490434202
 
-1-05-25 23:05:43.336356: I tensorflow/compiler/jit/xla_cpu_device.cc:41] Not creating XLA devices, tf_xla_enable_xla_devices not set
-2021-05-25 23:05:43.336759: I tensorflow/core/platform/cpu_feature_guard.cc:142] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
-To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
-2021-05-25 23:05:43.899957: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:116] None of the MLIR optimization passes are enabled (registered 2)
 Epoch 1/4
-1875/1875 [==============================] - 2s 901us/step - loss: 0.4852 - accuracy: 0.8563 - val_loss: 17.7789 - val_accuracy: 0.9591
+1875/1875 [==============================] - 2s 907us/step - loss: 0.4805 - accuracy: 0.8594 - val_loss: 16.6512 - val_accuracy: 0.9600
 Epoch 2/4
-1875/1875 [==============================] - 1s 690us/step - loss: 0.1518 - accuracy: 0.9560 - val_loss: 13.5507 - val_accuracy: 0.9674
+1875/1875 [==============================] - 1s 698us/step - loss: 0.1435 - accuracy: 0.9565 - val_loss: 13.0058 - val_accuracy: 0.9693
 Epoch 3/4
-1875/1875 [==============================] - 1s 694us/step - loss: 0.1083 - accuracy: 0.9677 - val_loss: 12.7393 - val_accuracy: 0.9729
+1875/1875 [==============================] - 1s 697us/step - loss: 0.1070 - accuracy: 0.9665 - val_loss: 13.1219 - val_accuracy: 0.9724
 Epoch 4/4
-1875/1875 [==============================] - 1s 692us/step - loss: 0.0896 - accuracy: 0.9730 - val_loss: 11.0361 - val_accuracy: 0.9772
-
+1875/1875 [==============================] - 1s 702us/step - loss: 0.0864 - accuracy: 0.9738 - val_loss: 11.8341 - val_accuracy: 0.9778
 The model believes its a: 4
+Epoch 1/4
+1875/1875 [==============================] - 2s 728us/step - loss: 0.5003 - accuracy: 0.8525 - val_loss: 20.0576 - val_accuracy: 0.9571
+Epoch 2/4
+1875/1875 [==============================] - 1s 693us/step - loss: 0.1552 - accuracy: 0.9539 - val_loss: 15.3820 - val_accuracy: 0.9688
+Epoch 3/4
+1875/1875 [==============================] - 1s 698us/step - loss: 0.1098 - accuracy: 0.9669 - val_loss: 12.7746 - val_accuracy: 0.9730
+Epoch 4/4
+1875/1875 [==============================] - 1s 691us/step - loss: 0.0892 - accuracy: 0.9720 - val_loss: 14.1590 - val_accuracy: 0.9721
+The model believes its a: 5
 ```
-<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/example_output.png" />
+
+Processed image:
+<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/processed_4.png" />
+Dataset image:
+<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dataset_5.png" />
 
 ### FUTURE CODE:
 This is what the user will see when we use the networks.
