@@ -22,6 +22,8 @@ model(images[2])
 show(images[2],labels[2])
 ```
 
+### Output:
+
 
 
 
