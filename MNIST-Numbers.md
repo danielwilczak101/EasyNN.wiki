@@ -1,10 +1,10 @@
 ### Dataset to do list:
 
-* Show images from the MNIST dataset.  
-* Be able to test your own number images.  
-* Show the users image when scaled to 28x28.
+* X Show images from the MNIST dataset.  
+* X Be able to test your own number images.  
+* X Show the users image when scaled to 28x28.
 * Compare your image to a dataset image.
-* Filter images given by the user to make them similar to the datasets images.  
+* X Filter images given by the user to make them similar to the datasets images.  
 
 
 ### CURRENT CODE:
