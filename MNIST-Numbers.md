@@ -44,7 +44,7 @@ The model believes its a: 4
 ```
 <img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/example_output.png" />
 
-### User code:
+### FUTURE CODE:
 This is what the user will see when we use the networks.
 
 #### Pre-trained:
