@@ -54,7 +54,7 @@ The model believes its a: 5
   
 Pre-Processed / Processed image:  
 
-<img width="420px" height="420px" align="left" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/four.jpg" />  
+<img width="420px" height="300px" align="left" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/four.jpg" />  
 <img width="420px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/processed_4.png" />  
 <br>
 
