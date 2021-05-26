@@ -8,6 +8,7 @@
 
 
 ### Current code:
+How the current code works for the user. 
 ```Python
 from examples.mnist import images, labels, show, model
 
