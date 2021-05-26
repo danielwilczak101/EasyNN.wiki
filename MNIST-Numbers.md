@@ -42,7 +42,8 @@ Epoch 4/4
 
 The model believes its a: 4
 ```
-[image goes here]
+
+https://github.com/danielwilczak101/EasyNN/blob/media/images/example_output.png
 
 ### User code:
 This is what the user will see when we use the networks.
