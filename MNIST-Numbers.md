@@ -51,11 +51,11 @@ Epoch 4/4
 1875/1875 [==============================] - 1s 691us/step - loss: 0.0892 - accuracy: 0.9720 - val_loss: 14.1590 - val_accuracy: 0.9721
 The model believes its a: 5
 ```
-
-Processed image:
-<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/processed_4.png" />
-Dataset image:
-<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dataset_5.png" />
+  
+Processed image:  
+<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/processed_4.png" />  
+Dataset image:  
+<img width="500px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dataset_5.png" />  
 
 ### FUTURE CODE:
 This is what the user will see when we use the networks.
