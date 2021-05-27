@@ -5,6 +5,8 @@
 * X Show the users image when scaled to 28x28.
 * Compare your image to a dataset image.
 * X Filter images given by the user to make them similar to the datasets images.  
+* Why not preprocess the image if its not 28x28. The user will never notice the feature.
+* 3 graph comparison with [Preprocessed],[Processed],[What that number typically looks like.] 
 
 
 ### CURRENT CODE:
