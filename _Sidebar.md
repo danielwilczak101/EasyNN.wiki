@@ -5,6 +5,9 @@
 
 ### Datasets
   * [MNIST Numbers](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers)
+  * [MNIST Fashion](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Fashion)
+
+### In work
   * [CIFAR 10](https://github.com/danielwilczak101/EasyNN/wiki/CIFAR-10)
 
 
