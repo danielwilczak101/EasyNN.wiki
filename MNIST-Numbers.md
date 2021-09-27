@@ -1,12 +1,12 @@
 ## MNIST Number:
 Basic descriptions of what these hand written functions are for.  
   
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict
-
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
+  
 #### model(image): 
 Untrained model that has structure setup. Model -> Train -> Predict
 ```Python
