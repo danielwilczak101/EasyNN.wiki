@@ -17,7 +17,7 @@ from EasyNN.dataset.mnist.number import trained_model, dataset
 # Downloads dataset to computer
 train_data,train_labels,test_data,test_labels = dataset
 
-# Used the train model on an example test image.
+# Uses the EasyNN train model on an example test image.
 print(trained_model(test_data[0]))
 ```
 
