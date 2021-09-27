@@ -1,7 +1,15 @@
 ### Functions:
 **model**:
 ```Python
-# Untrained network shell
+# Untrained model that has structure setup.
+from EasyNN.dataset.mnist.number import model, dataset
+
+# Downloads dataset to computer
+train_data,train_labels,test_data,test_labels = dataset
+
+# Train model and use an example test image to get a prediction on an image.
+print(model(test_data[0]))
+
 ```
 **trained_model**: 
 Trained model that is ready to use without any training.
