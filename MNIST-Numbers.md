@@ -1,7 +1,6 @@
 ### Functions:
-**model**:
+**model**: Untrained model that has structure setup.
 ```Python
-# Untrained model that has structure setup.
 from EasyNN.dataset.mnist.number import model, dataset
 
 # Downloads dataset to computer
