@@ -10,8 +10,8 @@ train_data,train_labels,test_data,test_labels = dataset
 print(model(test_data[0]))
 
 ```
-**trained_model**: 
-```
+**trained_model**: Use an EasyNN trained model to identify a test image.
+```Python
 from EasyNN.dataset.mnist.number import trained_model, dataset
 
 # Downloads dataset to computer
