@@ -1,15 +1,22 @@
-### Dataset to do list:
+### Functions:
+**model**:
+```Python
+# Untrained network shell
+```
+**trained_model**: 
+Trained model that is ready to use without any training.
+**show**: 
+  Two options:
+```Python
+   show(image, "image")  # Shows image as matplotlib graph
+   show(image, "array")  # Shows image as numpy array print out to proper width.
+```
+**dataset**:
+  
+**preprocess**:
+**compare**:
 
-* X Show images from the MNIST dataset.  
-* X Be able to test your own number images.  
-* X Show the users image when scaled to 28x28.
-* Compare your image to a dataset image.
-* X Filter images given by the user to make them similar to the datasets images.  
-* Why not preprocess the image if its not 28x28. The user will never notice the feature.
-* 3 graph comparison with [Preprocessed],[Processed],[What that number typically looks like.] 
-
-
-### CURRENT CODE:
+### Example code:
 How the current code works for the user. 
 ```Python
 from examples.mnist import images, labels, show, model, preprocess_input
