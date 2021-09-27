@@ -2,10 +2,11 @@
 Basic descriptions of what these hand written functions are for.  
   
 [model](#): Untrained model that has structure setup. Model -> Train -> Predict  
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
+[trained_model](#): Use an EasyNN trained model to identify a test image.  
+[show](#): Shows the image as either a matplotlib graph or numpy array printout with proper width.  
+[dataset](#): Grab 10,000 training image/labels and 1,000 test images/labels from EasyNN's github.  
+[preprocess](#): Still in work.  
+[compare](#): Still in work.
   
 #### model(image): 
 Untrained model that has structure setup. Model -> Train -> Predict
@@ -19,7 +20,7 @@ train_data,train_labels,test_data,test_labels = dataset
 print(model(test_data[0]))
 
 ```
-#### trained_model: 
+#### trained_model(image): 
 Use an EasyNN trained model to identify a test image.
 ```Python
 from EasyNN.dataset.mnist.number import trained_model, dataset
@@ -31,13 +32,14 @@ train_data,train_labels,test_data,test_labels = dataset
 print(trained_model(test_data[0]))
 ```
 
-**show**: 
-  Two options:
+#### show(image,output_type): 
+Shows the image as either a matplotlib graph or numpy array printout with proper width.
 ```Python
 show(image, "image")  # Shows image as matplotlib graph
 show(image, "array")  # Shows image as numpy array print out to proper width.
 ```
-**dataset**: Grab 10,000 training image/labels and 1,000 test images/labels from EasyNN's github.
+#### dataset(): 
+Grab 10,000 training image/labels and 1,000 test images/labels from EasyNN's github.
 ```Python
 from EasyNN.dataset.mnist.number import trained_model, dataset
 
@@ -52,11 +54,13 @@ show(user_image, "image")
 show(user_image, "array")
 ```
   
-**preprocess**:  
+#### preprocess(image):  
+Still in work.  
 ```Python
 Still in work.
 ``
-**compare**:  
+#### compare(image): 
+Still in work.   
 '''Python
 Still in work.
 ```
