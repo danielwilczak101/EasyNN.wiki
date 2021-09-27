@@ -8,7 +8,7 @@ Here you can learn all about the basics of getting started with EasyGA.
 * [Downloading Python](#)
 * [Pip Installing](#)
 * [Importing EasyNN](#)
-* [EasyNN Example](#)
+* [EasyNN Examples](#)
 
 ### [Basic Setup](#)
 Here you can learn about all the different ways you can change basic setup configuration of EasyNN.
