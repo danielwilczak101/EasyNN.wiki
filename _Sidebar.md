@@ -1,5 +1,6 @@
 ## [Home](https://github.com/danielwilczak101/EasyNN/wiki)
 ### EasyNN
+  * [Getting Started Guide](#)
 
 ### Basic Setup
 
