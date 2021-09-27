@@ -27,7 +27,20 @@ print(trained_model(test_data[0]))
 show(image, "image")  # Shows image as matplotlib graph
 show(image, "array")  # Shows image as numpy array print out to proper width.
 ```
-**dataset**:  
+**dataset**: Grab 10,000 training image/labels and 1,000 test images/labels from EasyNN's github.
+```Python
+from EasyNN.dataset.mnist.number import trained_model, dataset
+
+# Downloads dataset to computer
+train_data,train_labels,test_data,test_labels = dataset
+
+# Grab a test image from the dataset.
+user_image = test[0]
+
+# Use the show function to show a ploted image and array data.
+show(user_image, "image")
+show(user_image, "array")
+```
   
 **preprocess**:  
 ```Python
