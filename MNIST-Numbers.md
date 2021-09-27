@@ -16,8 +16,8 @@ Trained model that is ready to use without any training.
 **show**: 
   Two options:
 ```Python
-   show(image, "image")  # Shows image as matplotlib graph
-   show(image, "array")  # Shows image as numpy array print out to proper width.
+show(image, "image")  # Shows image as matplotlib graph
+show(image, "array")  # Shows image as numpy array print out to proper width.
 ```
 **dataset**:
   
