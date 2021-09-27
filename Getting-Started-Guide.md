@@ -5,7 +5,7 @@
 
 ## Pip Installing
 
-* EasyGA can be easily installed using pip
+* EasyNN can be easily installed using pip
 * Pip comes pre-installed with all Python versions after 2.7
 * But, if you don't already have pip installed, you can follow these instructions to install: [https://pip.pypa.io/en/stable/installing](https://pip.pypa.io/en/stable/installing/)
 
@@ -17,7 +17,7 @@ $ pip3 install EasyNN
 
 **If your having issues with windows installing python and not finding pip. We really like this tutorial for path changing and troubleshooting.** [https://projects.raspberrypi.org/en/projects/using-pip-on-windows](https://projects.raspberrypi.org/en/projects/using-pip-on-windows)
 
-## Importing EasyGA
+## Importing EasyNN
 
 * Importing EasyNN into your .py file is as easy as adding the following line of code to the top of the file:
 
@@ -25,7 +25,7 @@ $ pip3 install EasyNN
 import EasyNN
 ```
 
-## EasyGA Example
+## EasyNN Example
 
 ```Python
 import EasyNN
