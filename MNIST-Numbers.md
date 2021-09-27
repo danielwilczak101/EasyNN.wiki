@@ -1,5 +1,5 @@
 ### Functions:
-**model**: Untrained model that has structure setup.
+**model**: Untrained model that has structure setup. Model -> Train -> Predict
 ```Python
 from EasyNN.dataset.mnist.number import model, dataset
 
