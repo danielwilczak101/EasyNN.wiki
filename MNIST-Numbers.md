@@ -1,5 +1,5 @@
 ## Functions:
-Basic descriptions plus link to the functions.
+Basic descriptions plus link to the functions.  
 [model](#): Untrained model that has structure setup. Model -> Train -> Predict
 
 #### model(image): 
