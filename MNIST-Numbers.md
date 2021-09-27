@@ -19,10 +19,16 @@ Trained model that is ready to use without any training.
 show(image, "image")  # Shows image as matplotlib graph
 show(image, "array")  # Shows image as numpy array print out to proper width.
 ```
-**dataset**:
+**dataset**:  
   
-**preprocess**:
-**compare**:
+**preprocess**:  
+```Python
+Still in work.
+``
+**compare**:  
+'''Python
+Still in work.
+```
 
 ### Example code:
 How the current code works for the user. 
