@@ -1,5 +1,10 @@
-## Functions:
-Basic descriptions plus link to the functions.  
+## MNIST Number:
+Basic descriptions of what these hand written functions are for.  
+  
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict
+[model](#): Untrained model that has structure setup. Model -> Train -> Predict
 [model](#): Untrained model that has structure setup. Model -> Train -> Predict
 
 #### model(image): 
@@ -14,7 +19,8 @@ train_data,train_labels,test_data,test_labels = dataset
 print(model(test_data[0]))
 
 ```
-**trained_model**: Use an EasyNN trained model to identify a test image.
+#### trained_model: 
+Use an EasyNN trained model to identify a test image.
 ```Python
 from EasyNN.dataset.mnist.number import trained_model, dataset
 
