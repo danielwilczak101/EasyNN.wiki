@@ -12,7 +12,10 @@ print(model(test_data[0]))
 
 ```
 **trained_model**: 
+```
 Trained model that is ready to use without any training.
+```
+
 **show**: 
   Two options:
 ```Python
