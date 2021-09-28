@@ -31,6 +31,8 @@ This seems straight forward in the MNSIST Number dataset but on other datasets t
     }
 ```
 
+# EasyNN Model Functions:
+
 #### model(image): 
 Untrained model that has structure setup. Model -> Train -> Predict
 ```Python
