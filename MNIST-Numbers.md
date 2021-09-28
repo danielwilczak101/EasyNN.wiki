@@ -63,13 +63,28 @@ show(user_image, "array")
 #### preprocess(image):  
 Preprocessing an image so it looks similar to the datasets images.  
 ```Python
-Still in work.
+from EasyNN.dataset.mnist.number import preprocess, show
+
+# Preprocess image so it looks similar to the datasets image.
+user_image = preprocess("images/user_image.jpg")
+
+# Show the users image as matplotlib graph.
+show(user_image,"image")
 ```
 
 #### compare(image): 
 Compare your image resized to [28, 28] to a datasets image and a preprocessed version of your image.  
 ```Python
-Still in work.
+from EasyNN.dataset.mnist.number import preprocess, show, dataset
+
+# Grab the dataset
+train_data,train_labels,test_data,test_labels = dataset
+
+# Path to user image.
+user_image = "images/user_image.jpg"
+
+# Show the users image as matplotlib graph.
+compare(user_image,test_data[0])
 ```
 
 ### Example code:
