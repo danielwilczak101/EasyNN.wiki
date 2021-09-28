@@ -11,7 +11,7 @@ The MNIST dataset is an acronym that stands for the Modified National Institute 
 [trained_model](#): Use an EasyNN trained model to identify a test image.  
 [show](#): Shows the image as either a matplotlib graph or numpy array printout with proper width.  
 [dataset](#): Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.  
-[preprocess](#): Preprocessing an image so it looks similar to the datasets images. **(STILL IN WORK) **   
+[preprocess](#): Preprocessing an image so it looks similar to the datasets images. **(STILL IN WORK)**   
 [compare](#): Compare users image, dataset image and preprocessed image. **(STILL IN WORK)**
   
 #### model(image): 
