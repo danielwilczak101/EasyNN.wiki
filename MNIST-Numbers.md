@@ -13,7 +13,24 @@ The MNIST dataset is an acronym that stands for the Modified National Institute 
 [dataset](#): Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.  
 [preprocess](#): Preprocessing an image so it looks similar to the datasets images. **(STILL IN WORK)**   
 [compare](#): Compare users image, dataset image and preprocessed image. **(STILL IN WORK)**
-  
+
+## Model output dictionary. 
+This seems straight forward but on other datasets the number output can relate to a string. See the [MNIST Fashion dataset](#) to see and example of this.
+```Python
+    number_mnist_labels = {
+        0: 0,
+        1: 1,
+        2: 2,
+        3: 3,
+        4: 4,
+        5: 5,
+        6: 6,
+        7: 7,
+        8: 8,
+        9: 9
+    }
+```
+
 #### model(image): 
 Untrained model that has structure setup. Model -> Train -> Predict
 ```Python
