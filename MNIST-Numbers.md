@@ -75,7 +75,7 @@ show(user_image,"image")
 #### compare(image): 
 Compare your image resized to [28, 28] to a datasets image and a preprocessed version of your image.  
 ```Python
-from EasyNN.dataset.mnist.number import preprocess, show, dataset
+from EasyNN.dataset.mnist.number import compare, dataset
 
 # Grab the dataset
 train_data,train_labels,test_data,test_labels = dataset
