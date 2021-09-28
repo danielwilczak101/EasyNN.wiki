@@ -1,4 +1,7 @@
-![](https://github.com/danielwilczak101/EasyNN/blob/media/images/MnistExamples.png)
+<p align="center">
+  <img src="https://github.com/danielwilczak101/EasyNN/blob/media/images/MnistExamples.png">
+</p>
+
 
 ## MNIST Number:
 Basic descriptions of what these hand written functions are for.  
