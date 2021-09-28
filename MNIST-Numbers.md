@@ -7,12 +7,12 @@
 The MNIST dataset is an acronym that stands for the Modified National Institute of Standards and Technology dataset. It is a dataset of 60,000 small square 28×28 pixel grayscale images of handwritten single digits between 0 and 9.
 
 ## EasyNN Functions:
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
-[trained_model](#): Use an EasyNN trained model to identify a test image.  
-[show](#): Shows the image as either a matplotlib graph or numpy array printout with proper width.  
-[dataset](#): Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.  
-[preprocess](#): Preprocessing an image so it looks similar to the datasets images. **(STILL IN WORK)**   
-[compare](#): Compare users image, dataset image and preprocessed image. **(STILL IN WORK)**
+[model](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers#modelimage): Untrained model that has structure setup. Model -> Train -> Predict  
+[trained_model](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers#trained_modelimage): Use an EasyNN trained model to identify a test image.  
+[show](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers#showimageoutput_type): Shows the image as either a matplotlib graph or numpy array printout with proper width.  
+[dataset](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers#dataset): Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.  
+[preprocess](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers#preprocessimage): Preprocessing an image so it looks similar to the datasets images. **(STILL IN WORK)**   
+[compare](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers#compareimage): Compare users image, dataset image and preprocessed image. **(STILL IN WORK)**
 
 ## Model Output Dictionary:
 This seems straight forward in the MNSIST Number dataset but on other datasets the number output can relate to a string. See the [MNIST Fashion dataset](#) to see an example of this.
