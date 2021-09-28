@@ -15,7 +15,7 @@ The MNIST dataset is an acronym that stands for the Modified National Institute 
 [compare](#): Compare users image, dataset image and preprocessed image. **(STILL IN WORK)**
 
 ## Model Output Dictionary:
-This seems straight forward in the MNSIST Number dataset but on other datasets the number output can relate to a string. See the [MNIST Fashion dataset](#) to see and example of this.
+This seems straight forward in the MNSIST Number dataset but on other datasets the number output can relate to a string. See the [MNIST Fashion dataset](#) to see an example of this.
 ```Python
     number_mnist_labels = {
         0: 0,
