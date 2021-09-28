@@ -68,7 +68,7 @@ Still in work.
 
 #### compare(image): 
 Still in work.   
-'''Python
+```Python
 Still in work.
 ```
 
