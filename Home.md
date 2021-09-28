@@ -10,7 +10,7 @@ Here you can learn all about the basics of getting started with EasyGA.
 * [Importing EasyNN](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-Guide#importing-easynn)
 * [EasyNN Examples](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-Guide#easynn-example)
 
-### [Trained Model](#)
+### Trained Models
 Use the trained models section to see EasyNN's datasets and pre-trained neural networks ready to run.  
 [MNIST Number](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers) Classifier network for images of handwritten single digits between 0 and 9.  
 [MNIST Fashion]() Classifier network for Ten classes of human clothing images of the size 28x28 pixels.  
