@@ -86,5 +86,3 @@ user_image = "images/user_image.jpg"
 # Show the users image as matplotlib graph.
 compare(user_image,test_data[0])
 ```
-
-### Example code:
