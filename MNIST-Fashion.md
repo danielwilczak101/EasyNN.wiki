@@ -2,7 +2,7 @@
   <img src="https://github.com/danielwilczak101/EasyNN/blob/media/images/fashion_mnist_example.jpg">
 </p>
 
-## MNIST Number:
+## MNIST Fashion:
 Fashion-MNIST is a dataset of Zalando's article images—consisting of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated with a label from 10 classes. 
 
 ## EasyNN Functions:
