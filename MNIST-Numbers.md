@@ -61,13 +61,13 @@ show(user_image, "array")
 ```
   
 #### preprocess(image):  
-Still in work.  
+Preprocessing an image so it looks similar to the datasets images.  
 ```Python
 Still in work.
 ```
 
 #### compare(image): 
-Still in work.   
+Compare your image resized to [28, 28] to a datasets image and a preprocessed version of your image.  
 ```Python
 Still in work.
 ```
