@@ -45,7 +45,7 @@ show(image, "image")  # Shows image as matplotlib graph
 show(image, "array")  # Shows image as numpy array print out to proper width.
 ```
 #### dataset(): 
-Grab 10,000 training image/labels and 1,000 test images/labels from EasyNN's github.
+Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.
 ```Python
 from EasyNN.dataset.mnist.number import trained_model, dataset
 
