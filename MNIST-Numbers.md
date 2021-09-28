@@ -83,6 +83,8 @@ train_data,train_labels,test_data,test_labels = dataset
 # Path to user image.
 user_image = "images/user_image.jpg"
 
-# Show the users image as matplotlib graph.
-compare(user_image,test_data[0])
+processed_image = preprocess("user_image")
+
+# Show compare user_image, dataset image and preprocessed image.
+compare(user_image,test_data[0], processed_image)
 ```
