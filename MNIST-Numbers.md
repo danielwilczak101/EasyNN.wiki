@@ -11,8 +11,8 @@ The MNIST dataset is an acronym that stands for the Modified National Institute 
 [trained_model](#): Use an EasyNN trained model to identify a test image.  
 [show](#): Shows the image as either a matplotlib graph or numpy array printout with proper width.  
 [dataset](#): Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.  
-[preprocess](#): Still in work.  
-[compare](#): Still in work.
+[preprocess](#): Preprocessing an image so it looks similar to the datasets images. **(STILL IN WORK) **   
+[compare](#): Compare users image, dataset image and preprocessed image. **(STILL IN WORK)**
   
 #### model(image): 
 Untrained model that has structure setup. Model -> Train -> Predict
@@ -61,7 +61,7 @@ show(user_image, "array")
 ```
   
 #### preprocess(image):  
-Preprocessing an image so it looks similar to the datasets images.  
+Preprocessing an image so it looks similar to the datasets images. (STILL IN WORK)  
 ```Python
 from EasyNN.dataset.mnist.number import preprocess, show
 
@@ -73,7 +73,7 @@ show(user_image,"image")
 ```
 
 #### compare(image): 
-Compare your image resized to [28, 28] to a datasets image and a preprocessed version of your image.  
+Compare users image, dataset image and preprocessed image. (STILL IN WORK)
 ```Python
 from EasyNN.dataset.mnist.number import compare, dataset
 
@@ -85,6 +85,6 @@ user_image = "images/user_image.jpg"
 
 processed_image = preprocess("user_image")
 
-# Show compare user_image, dataset image and preprocessed image.
+# Compare user_image, dataset image and preprocessed image.
 compare(user_image,test_data[0], processed_image)
 ```
