@@ -5,7 +5,8 @@
 
 ## MNIST Number:
 The MNIST dataset is an acronym that stands for the Modified National Institute of Standards and Technology dataset. It is a dataset of 60,000 small square 28×28 pixel grayscale images of handwritten single digits between 0 and 9.
-  
+
+## EasyNN Functions:
 [model](#): Untrained model that has structure setup. Model -> Train -> Predict  
 [trained_model](#): Use an EasyNN trained model to identify a test image.  
 [show](#): Shows the image as either a matplotlib graph or numpy array printout with proper width.  
