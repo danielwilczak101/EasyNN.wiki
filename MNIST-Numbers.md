@@ -64,7 +64,7 @@ show(user_image, "array")
 Still in work.  
 ```Python
 Still in work.
-``
+```
 
 #### compare(image): 
 Still in work.   
