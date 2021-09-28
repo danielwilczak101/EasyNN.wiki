@@ -53,7 +53,7 @@ from EasyNN.dataset.mnist.number import trained_model, dataset
 train_data,train_labels,test_data,test_labels = dataset
 
 # Grab a test image from the dataset.
-user_image = test[0]
+user_image = test_data[0]
 
 # Use the show function to show a ploted image and array data.
 show(user_image, "image")
