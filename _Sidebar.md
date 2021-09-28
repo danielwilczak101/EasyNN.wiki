@@ -7,7 +7,7 @@
   * [MNIST Fashion](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Fashion)
 
 ### Custom Model Setup
-  * [Model](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers)
+  * [Model](#)
 
 ### Custom Dataset
   * [First Dataset](#)
