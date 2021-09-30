@@ -28,13 +28,24 @@ import EasyNN
 ## EasyNN Example
 
 ```Python
-import EasyNN
+from EasyNN.dataset.mnist.number import trained_model, dataset
 
-PUT EXAMPLE CODE HERE.
+# Downloads dataset to computer
+train_data,train_labels,test_data,test_labels = dataset
 
+# Uses the EasyNN train model on an example test image.
+print(trained_model(test_data[0]))
 ```
 
 ### Output
 ```bash
-PUT OUTPUT HERE.
+Downloading Trained MNIST model...
+Download complete.
+Downloading number_train-images-idx3-ubyte.gz...
+Downloading number_t10k-images-idx3-ubyte.gz...
+Downloading number_train-labels-idx1-ubyte.gz...
+Downloading number_t10k-labels-idx1-ubyte.gz...
+Download complete.
+Save complete.
+7
 ```
