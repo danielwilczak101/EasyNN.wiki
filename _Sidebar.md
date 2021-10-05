@@ -5,7 +5,7 @@
 ### Trained Models
   * [MNIST Numbers](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers)
   * [MNIST Fashion](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Fashion)
-  * [Cifar10](#)
+  * [Cifar10](https://github.com/danielwilczak101/EasyNN/wiki/Cifar10)
 
 
 
