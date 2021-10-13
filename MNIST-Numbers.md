@@ -14,6 +14,7 @@ print(model.classify(image))
 ```
 
 ### Full example:
+Move info can be found about [converting images](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility).
 ```Python
 from EasyNN.dataset.mnist.number import model
 from EasyNN.utilities.image.image import Image
