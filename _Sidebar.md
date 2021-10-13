@@ -7,5 +7,7 @@
   * [MNIST Fashion](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Fashion)
   * [Cifar10](https://github.com/danielwilczak101/EasyNN/wiki/Cifar10)
 
+### Utilities
+  * [Image]()
 
 
