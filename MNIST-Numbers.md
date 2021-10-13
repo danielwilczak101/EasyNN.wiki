@@ -19,6 +19,9 @@ from EasyNN.dataset.mnist.number import model
 from EasyNN.utilities.image.image import Image
 from EasyNN.utilities.download import download
 
+# Download an example image.
+download("four.jpg","https://github.com/danielwilczak101/EasyNN/raw/datasets/mnist/number/examples/four.jpg")
+
 format_options = dict(
     grayscale=True,
     invert=True,
@@ -27,9 +30,6 @@ format_options = dict(
     resize=(28, 28),
     rotate=3,
 )
-
-# Download an example image.
-download("four.jpg","https://github.com/danielwilczak101/EasyNN/raw/datasets/mnist/number/examples/four.jpg")
 
 # Because the image doesnt look like the dataset images we have to covert the image into the correct format.
 image = Image("four.jpg").format(**format_options)
