@@ -21,7 +21,7 @@ from EasyNN.utilities.image.image import Image
 from EasyNN.utilities.download import download
 
 # Download an example image.
-download("four.jpg","https://github.com/danielwilczak101/EasyNN/raw/datasets/mnist/number/examples/four.jpg")
+download("four.jpg","https://bit.ly/3lAJrMe")
 
 format_options = dict(
     grayscale=True,
