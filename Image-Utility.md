@@ -3,6 +3,8 @@ Image is used to be able to load and change your image so it looks similar to yo
 
 ### MNIST Example:
 ```Python
+from EasyNN.utilities.image.image import Image
+
 format_options = dict(
     grayscale=True,
     invert=True,
