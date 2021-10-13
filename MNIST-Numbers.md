@@ -31,7 +31,7 @@ format_options = dict(
 # Download an example image.
 download("four.jpg","https://github.com/danielwilczak101/EasyNN/raw/datasets/mnist/number/examples/four.jpg")
 
-# Converting your image into the correct format for the mnist number dataset.
+# Because the image doesnt look like the dataset images we have to covert the image into the correct format.
 image = Image("four.jpg").format(**format_options)
 
 print(model.classify(image))
