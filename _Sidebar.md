@@ -8,7 +8,7 @@
   * [Cifar10](https://github.com/danielwilczak101/EasyNN/wiki/Cifar10)
 
 ### Utilities
-  * [Image]()
+  * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
   * [Show]()
 
 
