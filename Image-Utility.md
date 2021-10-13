@@ -5,6 +5,7 @@ Show the functions parameters and then an explanation of each one.
 
 ### MNIST Example:
 ```Python
+from EasyNN.dataset.mnist.number import trained_model as model
 from EasyNN.utilities.image.image import Image
 
 format_options = dict(
