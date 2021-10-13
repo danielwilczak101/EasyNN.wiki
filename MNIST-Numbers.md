@@ -6,14 +6,14 @@
 ## MNIST Number:
 The MNIST dataset is an acronym that stands for the Modified National Institute of Standards and Technology dataset. It is a dataset of 60,000 small square 28×28 pixel grayscale images of handwritten single digits between 0 and 9.
 
-# Model:
+### Model:
 ```Python
 from EasyNN.dataset.mnist.number import model
 
 print(model.classify(image))
 ```
 
-Full example:
+### Full example:
 ```Python
 from EasyNN.dataset.mnist.number import model
 from EasyNN.utilities.image.image import Image
@@ -36,4 +36,9 @@ image = Image("four.jpg").format(**format_options)
 
 print(model.classify(image))
 ```
-
+### Output
+```bash
+Downloading four.jpg...
+Download complete.
+4
+```
