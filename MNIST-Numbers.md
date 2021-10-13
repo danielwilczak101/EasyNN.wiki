@@ -32,7 +32,7 @@ format_options = dict(
     rotate=3,
 )
 
-# Because the image doesnt look like the dataset images we have to covert the image into the correct format.
+# Converting your image into the correct format for the mnist number dataset.
 image = Image("four.jpg").format(**format_options)
 
 print(model.classify(image))
