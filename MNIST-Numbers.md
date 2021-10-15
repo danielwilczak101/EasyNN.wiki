@@ -8,7 +8,7 @@ The MNIST dataset is an acronym that stands for the Modified National Institute 
 
 ### Model:
 ```Python
-from EasyNN.dataset.mnist.number import model
+from examples.mnist.number.trained import model
 
 print(model.classify(image))
 ```
@@ -39,7 +39,11 @@ print(model.classify(image))
 ```
 ### Output
 ```bash
+Downloading numbers.npz...
+Download complete.
+Downloading model.npz...
+Download complete.
 Downloading four.jpg...
 Download complete.
-4
+9
 ```
