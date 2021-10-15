@@ -16,13 +16,16 @@ print(model.classify(image))
 ### Full example:
 More info can be found about [converting images](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility) in the utilities section.
 ```Python
-from EasyNN.dataset.mnist.number import model
-from EasyNN.utilities.image.image import Image
+from examples.mnist.number.trained import model
+from EasyNN.utilities.image.preprocess import image
 from EasyNN.utilities.download import download
 
-# Download an example image.
-download("four.jpg","https://bit.ly/3lAJrMe")
+# Download and example image.
+file = "four.jpg"
+url = "https://github.com/danielwilczak101/EasyNN/raw/datasets/mnist/number/examples/four.jpg"
+download(file, url)
 
+# Establish formating options
 format_options = dict(
     grayscale=True,
     invert=True,
@@ -33,17 +36,17 @@ format_options = dict(
 )
 
 # Converting your image into the correct format for the mnist number dataset.
-image = Image("four.jpg").format(**format_options)
+image = image(file).format(**format_options)
 
+# Tell me what the image is.
 print(model.classify(image))
+
 ```
 ### Output
 ```bash
-Downloading numbers.npz...
-Download complete.
 Downloading model.npz...
 Download complete.
 Downloading four.jpg...
 Download complete.
-9
+4
 ```
