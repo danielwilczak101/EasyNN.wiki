@@ -1,4 +1,4 @@
-# Liam Kehoe's Engineering Notebook
+# Engineering Notebook
 
 ## Sprint 1
 
