@@ -14,4 +14,8 @@
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
   * [Show]()
 
-
+### Engineering Notebooks
+  * [Daniel Wilczak](https://github.com/danielwilczak101/EasyNN/wiki/Daniel-Wilczak-Log)
+  * [Jack Nguyen](https://github.com/danielwilczak101/EasyNN/wiki/Jack-Nguyen-log)
+  * [Liam Kehoe](https://github.com/danielwilczak101/EasyNN/wiki/Liam-Kehoe-log)
+  * [Nathan Foster](https://github.com/danielwilczak101/EasyNN/wiki/Nathan-Foster-log)
