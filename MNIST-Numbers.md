@@ -17,16 +17,13 @@ print(model.classify(image))
 ### Full example:
 More info can be found about [converting images](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility) in the utilities section.
 ```Python
-from examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.trained import model
 from EasyNN.utilities.image.preprocess import image
 from EasyNN.utilities.download import download
 
-# Download and example image.
-file = "four.jpg"
-url = "https://github.com/danielwilczak101/EasyNN/raw/datasets/mnist/number/examples/four.jpg"
-download(file, url)
+# Download an example image.
+download("four.jpg","https://bit.ly/3lAJrMe")
 
-# Establish formating options
 format_options = dict(
     grayscale=True,
     invert=True,
@@ -37,17 +34,23 @@ format_options = dict(
 )
 
 # Converting your image into the correct format for the mnist number dataset.
-image = image(file).format(**format_options)
+image = image("four.jpg").format(**format_options)
 
-# Tell me what the image is.
 print(model.classify(image))
 
+model.show(image)
 ```
-### Output
+### Output:
 ```bash
-Downloading model.npz...
-Download complete.
-Downloading four.jpg...
-Download complete.
+Downloading - number_parameters.npz:
+[################################] 1769/1769 - 00:00:00
+Downloading - number_structure.pkl:
+[################################] 10700/10700 - 00:00:00
+Downloading - four.jpg:
+[################################] 1371/1371 - 00:00:00
 4
 ```
+### Image output:
+<p align="center">
+  <img width="400px" height="400px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/example_four.png">
+</p>
