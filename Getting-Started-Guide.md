@@ -48,3 +48,5 @@ Downloading - number_dataset.npz:
 [################################] 11221/11221 - 00:00:00
 0
 ```
+
+The downloads are only required once when using a trained model.
