@@ -8,9 +8,9 @@ The MNIST dataset is an acronym that stands for the Modified National Institute 
 
 ### Model:
 ```Python
-from examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.trained import model
 
-# Tell me what the image is.
+# Classify the an image in the dataset
 print(model.classify(image))
 ```
 
