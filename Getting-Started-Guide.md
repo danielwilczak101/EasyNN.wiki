@@ -26,24 +26,25 @@ import EasyNN
 ## EasyNN Example
 The MNIST dataset is an acronym that stands for the Modified National Institute of Standards and Technology dataset. It is a dataset of 60,000 small square 28×28 pixel grayscale images of handwritten single digits between 0 and 9. See more about the [number MNIST dataset](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers). 
 ```Python
-from EasyNN.dataset.mnist.number import trained_model, dataset
+from EasyNN.examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.data import dataset
 
-# Downloads dataset to computer
-train_data,train_labels,test_data,test_labels = dataset
+images, labels = dataset
 
-# Uses the EasyNN train model on an example test image.
-print(trained_model(test_data[0]))
+# Classify the second image in the dataset
+print(model.classify(images[1]))
+
+# Show the second image as well
+model.show(images[1])
 ```
 
 ### Output
 ```bash
-Downloading Trained MNIST model...
-Download complete.
-Downloading number_train-images-idx3-ubyte.gz...
-Downloading number_t10k-images-idx3-ubyte.gz...
-Downloading number_train-labels-idx1-ubyte.gz...
-Downloading number_t10k-labels-idx1-ubyte.gz...
-Download complete.
-Save complete.
-7
+Downloading - number_parameters.npz:
+[################################] 1769/1769 - 00:00:00
+Downloading - number_structure.pkl:
+[################################] 10700/10700 - 00:00:00
+Downloading - number_dataset.npz:
+[################################] 11221/11221 - 00:00:00
+0
 ```
