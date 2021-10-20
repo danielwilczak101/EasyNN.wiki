@@ -14,6 +14,29 @@ from EasyNN.examples.mnist.number.trained import model
 print(model.classify(image))
 ```
 
+### Dataset Example:
+```Python
+from EasyNN.examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.data import dataset
+
+images, labels = dataset
+
+# Classify what the second image is in the dataset.
+print(model.classify(images[1]))
+```
+
+### Dataset example output:
+```
+Downloading - number_parameters.npz:
+[################################] 1769/1769 - 00:00:00
+Downloading - number_structure.pkl:
+[################################] 10700/10700 - 00:00:00
+Downloading - number_dataset.npz:
+[################################] 11221/11221 - 00:00:00
+0
+```
+
+
 ### Full example:
 More info can be found about [converting images](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility) in the utilities section.
 ```Python
