@@ -1,4 +1,5 @@
-Image is used to be able to load and change your image so it looks similar to your datasets image.
+Images are a huge part of neural networks. Classification of images is a huge resource for many projects requiring some form of computer vision. EasyNN has created a **image** class to make converting your image into the proper form much easier. Let's get to some code.
 
-Show the functions parameters and then an explanation of each one.
+
+
 
