@@ -92,5 +92,5 @@ UPDATE
 ### Image output:
 UPDATE ME HERE
 <p align="center">
-  <img width="400px" height="400px" src="#">
+  <img width="400px" height="400px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dress_example.png">
 </p>
