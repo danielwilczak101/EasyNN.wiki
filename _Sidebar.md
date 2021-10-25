@@ -8,7 +8,7 @@
   * [Cifar10](https://github.com/danielwilczak101/EasyNN/wiki/Cifar10)
 
 ### Untrained Model
-  * [Getting Started Guide]()
+  * [Getting Started Guide](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model)
   * [Attributes]()
   * [Callbacks]()
   * [Termination]()
