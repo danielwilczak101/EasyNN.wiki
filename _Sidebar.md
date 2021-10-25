@@ -8,7 +8,11 @@
   * [Cifar10](https://github.com/danielwilczak101/EasyNN/wiki/Cifar10)
 
 ### Untrained Models
-  * [MNIST Numbers]()
+  * [Getting Stared Guide]()
+  * [Attributes]()
+  * [Callbacks]()
+  * [Termination]()
+  * [Graph Training]()
 
 ### Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
