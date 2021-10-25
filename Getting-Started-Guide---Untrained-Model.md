@@ -1,0 +1,1 @@
+Lets talk about how to make an untrained model.
