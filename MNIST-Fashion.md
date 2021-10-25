@@ -38,18 +38,18 @@ from EasyNN.examples.mnist.fashion.data import dataset
 images, labels = dataset
 
 # Classify what the second image is in the dataset.
-print(model.classify(images[1]))
+print(model.classify(images[0]))
 ```
 
 ### Dataset example output:
 ```
-Downloading - number_parameters.npz:
-[################################] 1769/1769 - 00:00:00
-Downloading - number_structure.pkl:
-[################################] 10700/10700 - 00:00:00
-Downloading - number_dataset.npz:
-[################################] 11221/11221 - 00:00:00
-0
+Downloading - fashion_parameters.npz:
+[################################] 4765/4765 - 00:00:00
+Downloading - fashion_structure.pkl:
+[################################] 13831/13831 - 00:00:00
+Downloading - fashion_dataset.npz:
+[################################] 30147/30147 - 00:00:00
+Ankle boot
 ```
 
 
