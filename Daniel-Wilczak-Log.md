@@ -4,6 +4,6 @@
 ## Sprint 2 :
 
 #### 10/25/2021:
-https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Fashion
+[Fashion MNIST](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Fashion)
 1. Updated fashion wiki page with fashion example.
 2. Added fashion example image to dataset and media to show image.
