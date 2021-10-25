@@ -60,20 +60,19 @@ from EasyNN.examples.mnist.fashion.trained import model
 from EasyNN.utilities.image.preprocess import image
 from EasyNN.utilities.download import download
 
-# Download an example image.
-download("four.jpg","UPDATE ME HERE")
+download("dress.jpg","https://bit.ly/3b7rsXF")
 
 format_options = dict(
     grayscale=True,
     invert=True,
     process=True,
-    contrast=30,
+    contrast=5,
     resize=(28, 28),
-    rotate=3,
+    rotate=0,
 )
 
-# Converting your image into the correct format for the mnist number dataset.
-image = image("four.jpg").format(**format_options)
+# Converting your image into the correct format for the mnist fashion dataset.
+image = image("dress.jpg").format(**format_options)
 
 print(model.classify(image))
 
@@ -81,16 +80,17 @@ model.show(image)
 ```
 ### Output:
 ```bash
-Downloading - number_parameters.npz:
-[################################] 1769/1769 - 00:00:00
-Downloading - number_structure.pkl:
-[################################] 10700/10700 - 00:00:00
-Downloading - four.jpg:
-[################################] 1371/1371 - 00:00:00
-UPDATE
+Downloading - fashion_parameters.npz:
+[################################] 4765/4765 - 00:00:00
+Downloading - fashion_structure.pkl:
+[################################] 13831/13831 - 00:00:00
+Downloading - fashion_dataset.npz:
+[################################] 30147/30147 - 00:00:00
+Downloading - dress.jpg:
+[################################] 25/25 - 00:00:00
+Dress
 ```
 ### Image output:
-UPDATE ME HERE
 <p align="center">
   <img width="400px" height="400px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dress_example.png">
 </p>
