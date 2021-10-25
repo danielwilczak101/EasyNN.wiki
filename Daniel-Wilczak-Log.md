@@ -1,4 +1,4 @@
-### Sprint 2 :
+## Sprint 2 :
 
 #### 10/25/2021:
 1. Updated fashion wiki page with fashion example.
