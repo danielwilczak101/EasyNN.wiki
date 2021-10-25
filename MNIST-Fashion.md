@@ -5,18 +5,10 @@
 ## MNIST Fashion:
 Fashion-MNIST is a dataset of Zalando's article images—consisting of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated with a label from 10 classes. 
 
-## EasyNN Functions:
-[model](#): Untrained model that has structure setup. Model -> Train -> Predict  
-[trained_model](#): Use an EasyNN trained model to identify a test image.  
-[show](#): Shows the image as either a matplotlib graph or numpy array printout with proper width.  
-[dataset](#): Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.  
-[preprocess](#): Preprocessing an image so it looks similar to the datasets images. **(STILL IN WORK)**   
-[compare](#): Compare users image, dataset image and preprocessed image. **(STILL IN WORK)**
-
-## Model Output Dictionary:
+## Dataset Labels:
 Used to translate the neural networks probability out to a string for human consumption.
 ```Python
-fashion_mnist_labels = {
+model.labels = {
     0 :	'T-shirt/top',
     1 :	'Trouser',
     2 :	'Pullover',
@@ -30,79 +22,75 @@ fashion_mnist_labels = {
 }
 ```
 
-# EasyNN Model Functions:
-
-#### model(image): 
-Untrained model that has structure setup. Model -> Train -> Predict
+### Model:
 ```Python
-from EasyNN.dataset.mnist.fashion import model, dataset
+from EasyNN.examples.mnist.fashion.trained import model
 
-# Downloads dataset to computer
-train_data,train_labels,test_data,test_labels = dataset
-
-# Trains model and use an example test image to get a prediction on an image.
-print(model(test_data[0]))
-
-```
-#### trained_model(image): 
-Use an EasyNN trained model to identify a test image.
-```Python
-from EasyNN.dataset.mnist.fashion import trained_model, dataset
-
-# Downloads dataset to computer
-train_data,train_labels,test_data,test_labels = dataset
-
-# Uses the EasyNN train model on an example test image.
-print(trained_model(test_data[0]))
+# Classify the an image in the dataset
+print(model.classify(image))
 ```
 
-#### show(image,output_type): 
-Shows the image as either a matplotlib graph or numpy array printout with proper width.
+### Dataset Example:
 ```Python
-show(image, "image")  # Shows image as matplotlib graph
-show(image, "array")  # Shows image as numpy array print out to proper width.
-```
-#### dataset(): 
-Grab 60,000 training image/labels and 10,000 test images/labels from EasyNN's github.
-```Python
-from EasyNN.dataset.mnist.fashion import trained_model, dataset
+from EasyNN.examples.mnist.fashion.trained import model
+from EasyNN.examples.mnist.fashion.data import dataset
 
-# Downloads dataset to computer
-train_data,train_labels,test_data,test_labels = dataset
+images, labels = dataset
 
-# Grab a test image from the dataset.
-user_image = test_data[0]
-
-# Use the show function to show a ploted image and array data.
-show(user_image, "image")
-show(user_image, "array")
-```
-  
-#### preprocess(image):  
-Preprocessing an image so it looks similar to the datasets images. (STILL IN WORK)  
-```Python
-from EasyNN.dataset.mnist.fashion import preprocess, show
-
-# Preprocess image so it looks similar to the datasets image.
-user_image = preprocess("images/user_image.jpg")
-
-# Show the users image as matplotlib graph.
-show(user_image,"image")
+# Classify what the second image is in the dataset.
+print(model.classify(images[1]))
 ```
 
-#### compare(image): 
-Compare users image, dataset image and preprocessed image. (STILL IN WORK)
-```Python
-from EasyNN.dataset.mnist.fashion import compare, dataset
-
-# Grab the dataset
-train_data,train_labels,test_data,test_labels = dataset
-
-# Path to user image.
-user_image = "images/user_image.jpg"
-
-processed_image = preprocess("user_image")
-
-# Compare user_image, dataset image and preprocessed image.
-compare(user_image,test_data[0], processed_image)
+### Dataset example output:
 ```
+Downloading - number_parameters.npz:
+[################################] 1769/1769 - 00:00:00
+Downloading - number_structure.pkl:
+[################################] 10700/10700 - 00:00:00
+Downloading - number_dataset.npz:
+[################################] 11221/11221 - 00:00:00
+0
+```
+
+
+### Full example:
+More info can be found about [converting images](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility) in the utilities section.
+```Python
+from EasyNN.examples.mnist.fashion.trained import model
+from EasyNN.utilities.image.preprocess import image
+from EasyNN.utilities.download import download
+
+# Download an example image.
+download("four.jpg","UPDATE ME HERE")
+
+format_options = dict(
+    grayscale=True,
+    invert=True,
+    process=True,
+    contrast=30,
+    resize=(28, 28),
+    rotate=3,
+)
+
+# Converting your image into the correct format for the mnist number dataset.
+image = image("four.jpg").format(**format_options)
+
+print(model.classify(image))
+
+model.show(image)
+```
+### Output:
+```bash
+Downloading - number_parameters.npz:
+[################################] 1769/1769 - 00:00:00
+Downloading - number_structure.pkl:
+[################################] 10700/10700 - 00:00:00
+Downloading - four.jpg:
+[################################] 1371/1371 - 00:00:00
+UPDATE
+```
+### Image output:
+UPDATE ME HERE
+<p align="center">
+  <img width="400px" height="400px" src="#">
+</p>
