@@ -6,4 +6,4 @@
 #### 10/25/2021:
 [Fashion MNIST](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Fashion)
 1. Updated fashion wiki page with fashion example.
-2. Added fashion example image to dataset and media to show image.
+2. Added fashion [example image](https://github.com/danielwilczak101/EasyNN/blob/datasets/mnist/fashion/examples/dress.jpg) to dataset and media to show image.
