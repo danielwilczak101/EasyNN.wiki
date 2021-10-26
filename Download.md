@@ -13,3 +13,5 @@ download("dress.jpg","https://bit.ly/3b7rsXF")
 Downloading - dress.jpg:
 [################################] 25/25 - 00:00:00
 ```
+
+With this example the file dress.jpg will be downloaded and saved where ever your file was run from.
