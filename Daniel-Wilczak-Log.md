@@ -11,3 +11,4 @@
 #### 10/26/2021
 1. Added to and restructured the Wiki Sidebar to added needed sections.
 2. Added content to the [download](https://github.com/danielwilczak101/EasyNN/wiki/Download) utility page.
+3. Added content to the [show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show) utility page.
