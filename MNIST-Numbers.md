@@ -74,6 +74,6 @@ Downloading - four.jpg:
 4
 ```
 ### Image output:
-<p align="center">
-  <img width="400px" height="400px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/example_four.png">
+<p>
+  <img width="350px" height="300px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/example_four.png">
 </p>
