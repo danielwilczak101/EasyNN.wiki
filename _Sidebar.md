@@ -10,7 +10,6 @@
 ### Untrained Model
   * [Getting Started Guide](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model)
   * [Attributes](#)
-  * [Dataset](#)
   * [Callbacks](#)
   * [Termination](#)
   * [Graph Training](#)
@@ -19,9 +18,14 @@
   * [Format](#)
   * [Convert your Data](#)
   
-### Utilities
+### Image Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
+  * [Compare](#)
   * [Show](#)
+
+### General Utilities
+  * [Download](#)
+
 
 ### Engineering Notebooks
   * [Daniel Wilczak](https://github.com/danielwilczak101/EasyNN/wiki/Daniel-Wilczak-Log)
