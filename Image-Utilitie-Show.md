@@ -16,3 +16,30 @@ model.show(images[0])
   <img width="350px" height="300px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/five_example_show.png">
 </p>
 
+#### Downloaded Example:
+This functionality can also be paired up with downloaded images that are properly sized.
+
+```Python
+from EasyNN.examples.mnist.fashion.trained import model
+from EasyNN.utilities.image.preprocess import image
+from EasyNN.utilities.download import download
+
+download("dress.jpg","https://bit.ly/3b7rsXF")
+
+format_options = dict(
+    grayscale=True,
+    invert=True,
+    process=True,
+    contrast=5,
+    resize=(28, 28),
+    rotate=0,
+)
+
+# Converting your image into the correct format for the MNIST fashion dataset.
+image = image("dress.jpg").format(**format_options)
+
+model.show(image)
+```
+
+#### Output:
+
