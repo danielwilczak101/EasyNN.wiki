@@ -16,7 +16,7 @@
   * [Graph Training](#)
 
 ### Dataset
-  * [Formatting](#)
+  * [Format](#)
   * [Convert your Data](#)
   
 ### Utilities
