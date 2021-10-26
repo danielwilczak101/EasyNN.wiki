@@ -24,7 +24,7 @@
   * [Show](#)
 
 ### General Utilities
-  * [Download]()
+  * [Download](https://github.com/danielwilczak101/EasyNN/wiki/Download)
 
 
 ### Engineering Notebooks
