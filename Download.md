@@ -1,4 +1,4 @@
-EasyNN has downloading files from the internet built the package. Downloading is even built into our examples to make it easier for our users to try out our examples.
+EasyNN has downloading files from the internet built into the package. Downloading is even built into our examples to make it easier for our users to try out our examples.
 
 #### To use the download utility:
 ```Python
