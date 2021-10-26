@@ -12,4 +12,7 @@ model.show(images[0])
 ```
 
 #### Output:
-IMAGE GOES HERE
+<p>
+  <img src="https://github.com/danielwilczak101/EasyNN/blob/media/images/five_example_show.png">
+</p>
+
