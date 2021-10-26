@@ -1,4 +1,4 @@
-Every trained model allows for a ``model.show()`` function that will output the data in a more desirable way. A few examples can be seen below.
+Every trained model allows for a ``model.show()`` function that will output the data in a format that follows the datasets form. A few examples can be seen below.
 
 #### Number MNIST Dataset:
 To learn more about the [MNIST handwritten dataset](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers).
