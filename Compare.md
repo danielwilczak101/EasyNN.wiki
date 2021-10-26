@@ -2,7 +2,6 @@ Compare allows users to compare their own image to that of the dataset. For the 
 
 #### To use the compare utility:
 ```Python
-from EasyNN.examples.mnist.number.trained import model
 from EasyNN.utilities.image.preprocess import image
 from EasyNN.utilities.image.compare import compare
 from EasyNN.utilities.download import download
@@ -25,8 +24,6 @@ format_options = dict(
 image = image("four.jpg").format(**format_options)
 
 compare(image,dataset)
-
-print(model.classify(image))
 ```
 
 #### Ouput:
