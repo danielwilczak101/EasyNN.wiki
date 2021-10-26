@@ -10,10 +10,11 @@
 ### Untrained Model
   * [Getting Started Guide](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model)
   * [Attributes]()
+  * [Dataset]()
   * [Callbacks]()
   * [Termination]()
   * [Graph Training]()
-
+  
 ### Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
   * [Show]()
