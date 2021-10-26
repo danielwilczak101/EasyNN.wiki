@@ -3,48 +3,48 @@
 ## Sprint 1
 
 #### 9/16
-Set up Visual Studio Code to push and pull EasyNN code to and from Github
+* Set up Visual Studio Code to push and pull EasyNN code to and from Github
 
 #### 9/17
- * Worked on the product vision and product backlog to be turned in
+* Worked on the product vision and product backlog to be turned in
 
 #### 9/19
-Worked on preprocessing function
+* Worked on preprocessing function
 
 #### 9/24
-Worked on the SDS
+* Worked on the SDS
 
 #### 9/26
-Worked on the SRS
-Worked on the Presentation for the sprint demo
+* Worked on the SRS
+* Worked on the Presentation for the sprint demo
 
 #### 9/28
-Submitted SRS and SDS v1
+* Submitted SRS and SDS v1
 
 #### 10/5
-Presented the sprint 1 demo
+* Presented the sprint 1 demo
 
 #### 10/11
-Started creating the GUI for the preprocessing functions
+* Started creating the GUI for the preprocessing functions
 
 #### 10/13
-Continued working on the GUI for the preprocessing functions
+* Continued working on the GUI for the preprocessing functions
 
 #### 10/15
-Continued working on the GUI for the preprocessing functions
+* Continued working on the GUI for the preprocessing functions
 
 #### 10/17
-Started working on the test plan
+* Started working on the test plan
 
 #### 10/19
-Finished test plan v1
+* Finished test plan v1
 
 #### 10/24
-Worked on SRS and SDS v2
+* Worked on SRS and SDS v2
 
 #### 10/25
-Continued working on SRS and SDS v2
+* Continued working on SRS and SDS v2
 
 #### 10/26 
-Finished SRS and SDS v2
-Started work on sprint 2 demo
+* Finished SRS and SDS v2
+* Started work on sprint 2 demo
