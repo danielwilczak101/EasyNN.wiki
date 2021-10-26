@@ -23,7 +23,8 @@ format_options = dict(
 # Converting your image into the correct format for the mnist number dataset.
 image = image("four.jpg").format(**format_options)
 
-compare(image,dataset = dataset)
+# Compare our image to random dataset images.
+compare(image,dataset=dataset)
 ```
 
 #### Ouput:
