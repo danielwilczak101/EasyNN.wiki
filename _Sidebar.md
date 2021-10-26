@@ -14,6 +14,10 @@
   * [Callbacks]()
   * [Termination]()
   * [Graph Training]()
+
+### Dataset
+  * [Formatting]
+  * [Convert your Data]
   
 ### Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
