@@ -20,7 +20,7 @@
   
 ### Image Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
-  * [Compare](#)
+  * [Compare](https://github.com/danielwilczak101/EasyNN/wiki/Compare)
   * [Show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show)
 
 ### General Utilities
