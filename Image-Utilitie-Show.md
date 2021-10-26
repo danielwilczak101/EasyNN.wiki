@@ -1,0 +1,15 @@
+Every trained model allows for a ``model.show()`` function that will output the data in a more desirable way. A few examples can be seen below.
+
+#### Number MNIST Dataset:
+To learn more about the [MNIST handwritten dataset](https://github.com/danielwilczak101/EasyNN/wiki/MNIST-Numbers).
+```Python
+from EasyNN.examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.data import dataset
+
+images, labels = dataset
+
+model.show(images[0])
+```
+
+#### Output:
+IMAGE GOES HERE
