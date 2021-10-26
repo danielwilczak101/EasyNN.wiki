@@ -1,5 +1,5 @@
 ## Sprint 1:
-1. Added alot but did not setup notebook. If you want to see the code I added then just look through the contributes part of the the GitHub repository.
+1. Added alot but did not setup notebook. If you want to see the code I added then just look through the [contributes part](https://github.com/danielwilczak101/EasyNN/graphs/contributors) of the the GitHub repository.
 
 ## Sprint 2 :
 
