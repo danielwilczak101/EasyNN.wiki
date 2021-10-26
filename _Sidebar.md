@@ -21,7 +21,7 @@
 ### Image Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
   * [Compare](#)
-  * [Show](#)
+  * [Show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show)
 
 ### General Utilities
   * [Download](https://github.com/danielwilczak101/EasyNN/wiki/Download)
