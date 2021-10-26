@@ -13,6 +13,6 @@ model.show(images[0])
 
 #### Output:
 <p>
-  <img width="300px" height="300px"  src="https://github.com/danielwilczak101/EasyNN/blob/media/images/five_example_show.png">
+  <img width="300px" height="350px"  src="https://github.com/danielwilczak101/EasyNN/blob/media/images/five_example_show.png">
 </p>
 
