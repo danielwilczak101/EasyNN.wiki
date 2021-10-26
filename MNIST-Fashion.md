@@ -91,6 +91,6 @@ Downloading - dress.jpg:
 Dress
 ```
 ### Image output:
-<p align="center">
-  <img width="400px" height="400px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dress_example.png">
+<p>
+  <img width="350px" height="300px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/dress_example.png">
 </p>
