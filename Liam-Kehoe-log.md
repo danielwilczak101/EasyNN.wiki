@@ -39,6 +39,9 @@
 #### 10/19
 * Finished test plan v1
 
+#### 10/21
+* Continued working on the GUI
+
 #### 10/24
 * Worked on SRS and SDS v2
 
