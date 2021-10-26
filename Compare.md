@@ -27,5 +27,14 @@ compare(image,dataset = dataset)
 ```
 
 #### Ouput:
+```
+Downloading - number_dataset.npz:
+[################################] 11221/11221 - 00:00:00
+Downloading - four.jpg:
+[################################] 1371/1371 - 00:00:00
+```
 
+<p>
+  <img width="450px" height="400px" src="https://github.com/danielwilczak101/EasyNN/blob/media/images/compare_example.png">
+</p>
 
