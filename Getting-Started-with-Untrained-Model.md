@@ -9,3 +9,22 @@ I think we should go over sections of untrained model.
 5. Using your trained model.
 
 Show a full example of maybe MNIST number.
+
+```Python
+
+
+from EasyNN.examples.mnist.number.untrained import model
+from EasyNN.examples.mnist.number.data import dataset
+from EasyNN.model import Model
+
+images, labels = dataset
+
+# Train the model.
+model.train()
+model.save("number")
+
+# Load the saved model
+model = Model.load("number")
+
+
+```
