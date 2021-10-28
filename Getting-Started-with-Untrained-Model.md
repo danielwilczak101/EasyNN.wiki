@@ -11,20 +11,16 @@ I think we should go over sections of untrained model.
 Show a full example of maybe MNIST number.
 
 ```Python
-
-
-from EasyNN.examples.mnist.number.untrained import model
+from EasyNN.model import Network, Normalize, Randomize, ReLU, LogSoftMax
 from EasyNN.examples.mnist.number.data import dataset
-from EasyNN.model import Model
 
-images, labels = dataset
+# Create the mnist model.
+model = Network(
+    Normalize(1e-3), Randomize(0.01),
+    1024, ReLU,
+    256, ReLU,
+    10, LogSoftMax,
+)
 
-# Train the model.
-model.train()
-model.save("number")
-
-# Load the saved model
-model = Model.load("number")
-
-
+model.training.data = dataset
 ```
