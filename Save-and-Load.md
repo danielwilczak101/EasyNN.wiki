@@ -12,7 +12,7 @@ name_parameters.npz
 name_structure.pkl
 ```
 
-Click here to see a [Save full example](#).
+Click here to see a [Save full example](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load#save-full-xor-example).
 
 #### Loading Model:
 To load a model its only two lines. Importing the base model class and loading your saved model by using its name.
@@ -22,7 +22,7 @@ from EasyNN.model import Model
 model = Model.load("name")
 ```
 
-Click here to see a [Load full example](#).
+Click here to see a [Load full example](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load#load-full-example).
 
 ### Save Full XOR example:
 ```Python
