@@ -1,7 +1,7 @@
 Saving and loading your trained model is critical. No one wants to spend hours training to just use there model once. EasyNN handles saving and loading in a few lines.
 
-## Save:
-Once your model has been trained. This is all you will need to save
+#### Save:
+Once your model has been trained. This is all you will need to save. [Full example](#).
 ```Python
 model.save("name")
 ```
@@ -12,15 +12,15 @@ name_parameters.npz
 name_structure.pkl
 ```
 
-## Loading Model
-To load a model its only two lines. Importing the base model class and loading your saved model by using its name.
+#### Loading Model:
+To load a model its only two lines. Importing the base model class and loading your saved model by using its name.[Full example](#)
 ```Python
 from EasyNN.model import Model
 
 model = Model.load("name")
 ```
 
-#### Full XOR example:
+### Save Full XOR example:
 ```Python
 from EasyNN.model import Network, ReLU, LogSoftMax
 
@@ -83,15 +83,7 @@ model.train()
 model.save("xor")
 ```
 
-## Loading Model
-To load a model its only two lines. Importing the base model class and loading your saved model by using its name.
-```Python
-from EasyNN.model import Model
-
-model = Model.load("name")
-```
-
-#### Full example:
+### Load Full example:
 ```Python
 from EasyNN.model import Model
 import numpy as np
