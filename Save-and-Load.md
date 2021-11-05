@@ -14,7 +14,57 @@ name_structure.pkl
 
 #### Full example:
 ```Python
-PUT FULL UNTRAINED EXAMPLE.
+from EasyNN.model import Network, ReLU, LogSoftMax
+
+import EasyNN.callbacks as cb
+import numpy as np
+
+# Setup the XOR dataset.
+data = np.array([
+    [0,0],
+    [0,1],
+    [1,0],
+    [1,1]
+] * 100, dtype=int)
+
+labels = np.array([0,1,1,0] * 100, dtype=int)
+
+# Create the Neural Network Model.
+model = Network(
+    16, ReLU,
+    2, LogSoftMax,
+)
+
+# Set the models labels
+model.labels = {
+    0: 0,
+    1: 1
+}
+
+# Set your models data
+model.training.data = (data, labels)
+
+# Change to a small learning rate.
+model.optimizer.lr = 0.01
+
+model.callback(
+    # Set when to terminate point. 
+    # In this case it will end once your validation accuracy hits above 90% five times.
+    cb.ReachValidationAccuracy(limit=0.90, patience=3),
+)
+
+# Print every 20 iterations.
+model.on_training_start(
+    cb.Printer(
+        iteration=True,
+        frequency=20)
+)
+
+# Always at the end of your setup
+model.train()
+
+# Save your model so that you can use it later.
+model.save("xor")
 ```
 
 ## Loading Model
@@ -27,7 +77,13 @@ model = Model.load("name")
 
 #### Full example:
 ```Python
-PUT FULL UNTRAINED EXAMPLE.
+from EasyNN.model import Model
+
+# Load the trained model we saved.
+model = Model.load("xor")
+
+# Classify an example.
+print(model.classify(np.array([0,1])))
 ```
 
 
