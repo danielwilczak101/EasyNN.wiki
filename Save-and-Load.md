@@ -6,7 +6,7 @@ This is all you need once your model has been saved.
 model.save("name")
 ```
 
-Saving the model will output two files. The **parameters file** are all the models optimized numbers. The structure is a pickle file that stores most of the code necessary to run a model.
+Saving the model will output two files. The **parameters file** are all the models optimized numbers. The **structure** is a pickle file that stores most of the code necessary to run a model.
 ```Bash
 name_parameters.npz
 name_structure.pkl
