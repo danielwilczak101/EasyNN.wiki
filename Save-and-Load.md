@@ -1,6 +1,6 @@
 Saving and loading your trained model is critical. No one wants to spend hours training to just use there model once. EasyNN handles saving and loading in a few lines.
 
-#### Save:
+## Save:
 Once your model has been trained. This is all you will need to save. 
 ```Python
 model.save("name")
@@ -14,7 +14,7 @@ name_structure.pkl
 
 Click here to see a [Save full example](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load#save-full-xor-example).
 
-#### Loading Model:
+## Loading Model:
 To load a model its only two lines. Importing the base model class and loading your saved model by using its name.
 ```Python
 from EasyNN.model import Model
