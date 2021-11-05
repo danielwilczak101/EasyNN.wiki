@@ -35,14 +35,14 @@ model = Network(
     2, LogSoftMax,
 )
 
+# Set your models data
+model.training.data = (data, labels)
+
 # Set the models labels
 model.labels = {
     0: 0,
     1: 1
 }
-
-# Set your models data
-model.training.data = (data, labels)
 
 # Change to a small learning rate.
 model.optimizer.lr = 0.01
