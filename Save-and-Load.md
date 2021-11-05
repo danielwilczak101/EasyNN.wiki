@@ -12,13 +12,16 @@ name_parameters.npz
 name_structure.pkl
 ```
 
+Click here to see a [Full example](#).
+
 #### Loading Model:
-To load a model its only two lines. Importing the base model class and loading your saved model by using its name.[Full example](#)
+To load a model its only two lines. Importing the base model class and loading your saved model by using its name.
 ```Python
 from EasyNN.model import Model
 
 model = Model.load("name")
 ```
+
 
 ### Save Full XOR example:
 ```Python
