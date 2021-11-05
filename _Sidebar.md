@@ -11,7 +11,7 @@
   * [Getting Started Guide](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model)
   * [Attributes](#)
   * [Callbacks](#)
-  * [Save / Load](#)
+  * [Save / Load](https://github.com/danielwilczak101/EasyNN/wiki/Load---Save)
   * [Graph Training](#)
 
 ### Dataset
