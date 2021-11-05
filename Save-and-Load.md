@@ -87,6 +87,25 @@ model.train()
 model.save("xor")
 ```
 
+#### Output:
+```
+  model.training.iteration = 0
+  model.training.iteration = 20
+  model.training.iteration = 40
+      model.accuracy(*model.validation.sample) = 1.0
+    model._optimizer_lr = 0.010625
+  model.training.iteration = 60
+  model.training.iteration = 80
+      model.accuracy(*model.validation.sample) = 1.0
+    model._optimizer_lr = 0.0112890625
+  model.training.iteration = 100
+  model.training.iteration = 120
+      model.accuracy(*model.validation.sample) = 1.0
+    model._optimizer_lr = 0.01199462890625
+Parameters saved.
+```
+
+
 ### Load Full example:
 ```Python
 from EasyNN.model import Model
@@ -99,4 +118,8 @@ model = Model.load("xor")
 print(model.classify(np.array([0,1])))
 ```
 
+#### Output:
+```
+1
+```
 
