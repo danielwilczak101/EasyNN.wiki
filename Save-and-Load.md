@@ -12,7 +12,7 @@ name_parameters.npz
 name_structure.pkl
 ```
 
-#### Full example:
+#### Full XOR example:
 ```Python
 from EasyNN.model import Network, ReLU, LogSoftMax
 
