@@ -78,6 +78,7 @@ model = Model.load("name")
 #### Full example:
 ```Python
 from EasyNN.model import Model
+import numpy as np
 
 # Load the trained model we saved.
 model = Model.load("xor")
