@@ -26,6 +26,7 @@ format_options = dict(
 # Converting your image into the correct format for the mnist number dataset.
 image = image("four.jpg").format(**format_options)
 
+# Show function is tied to a model.
 model.show(image)
 ```
 
