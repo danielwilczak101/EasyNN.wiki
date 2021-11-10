@@ -30,7 +30,7 @@ image = image("four.jpg").format(**format_options)
 model.show(image)
 ```
 
-## Image paramaters
+## Image Parameters
 These are the current attributes that the image class allows you to modify.  
 
 **grayscale**=True  
