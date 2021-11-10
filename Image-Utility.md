@@ -29,14 +29,15 @@ image = image("four.jpg").format(**format_options)
 model.show(image)
 ```
 
-## Attributes
+## Image paramaters
 These are the current attributes that the image class allows you to modify.  
-grayscale=True  
-invert=True  
-process=True  
-contrast=30  
-resize=(28, 28)  
-rotate=3  
+
+**grayscale**=True  
+**invert**=True  
+**process**=True  
+**contrast**=30  
+**resize**=(28, 28)  
+**rotate**=3  
 
 
 
