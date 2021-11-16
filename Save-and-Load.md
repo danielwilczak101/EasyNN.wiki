@@ -27,7 +27,8 @@ Click here to see a [Load full example](https://github.com/danielwilczak101/Easy
 <br />
 <br />
 
-### Create and save Full XOR example:
+### Full example:
+This full example creates the an XOR model, trains the model and saves it.
 ```Python
 from EasyNN.model import Network, ReLU, LogSoftMax
 
