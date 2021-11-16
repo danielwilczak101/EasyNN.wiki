@@ -24,7 +24,7 @@ model = Model.load("name")
 
 Click here to see a [Load full example](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load#load-full-example).
 
-### Save Full XOR example:
+### Create and save Full XOR example:
 ```Python
 from EasyNN.model import Network, ReLU, LogSoftMax
 
