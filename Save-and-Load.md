@@ -83,19 +83,29 @@ model.save("xor")
 
 #### Output:
 ```
-  model.training.iteration = 0
-  model.training.iteration = 20
-  model.training.iteration = 40
-      model.accuracy(*model.validation.sample) = 1.0
-    model._optimizer_lr = 0.010625
-  model.training.iteration = 60
-  model.training.iteration = 80
-      model.accuracy(*model.validation.sample) = 1.0
-    model._optimizer_lr = 0.0112890625
-  model.training.iteration = 100
-  model.training.iteration = 120
-      model.accuracy(*model.validation.sample) = 1.0
-    model._optimizer_lr = 0.01199462890625
+Iteration: 0
+Iteration: 10
+Iteration: 20
+Iteration: 30
+Iteration: 40
+Iteration: 44, Validation Accuracy: 0.76171875
+Iteration: 50
+Iteration: 60
+Iteration: 70
+Iteration: 80
+Iteration: 89, Validation Accuracy: 1.0
+Iteration: 90
+Iteration: 100
+Iteration: 110
+Iteration: 120
+Iteration: 130
+Iteration: 135, Validation Accuracy: 1.0
+Iteration: 140
+Iteration: 150
+Iteration: 160
+Iteration: 170
+Iteration: 180
+Iteration: 180, Validation Accuracy: 1.0
 Parameters saved.
 ```
 
