@@ -67,7 +67,7 @@ model.optimizer.lr = 0.01
 # Set when to terminate point. Training will end once your
 # validation accuracy hits above 90% three times.
 model.callback(
-    cb.ReachValidationAccuracy(limit=0.90, patience=3),
+    cb.ReachValidationAccuracy(limit=0.90, patience=2),
 )
 
 # Print the accuracy and iteration count every 10 iterations.
@@ -100,12 +100,6 @@ Iteration: 110
 Iteration: 120
 Iteration: 130
 Iteration: 135, Validation Accuracy: 1.0
-Iteration: 140
-Iteration: 150
-Iteration: 160
-Iteration: 170
-Iteration: 180
-Iteration: 180, Validation Accuracy: 1.0
 Parameters saved.
 ```
 
