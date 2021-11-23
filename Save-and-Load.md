@@ -28,7 +28,7 @@ Click here to see a [Load full example](https://github.com/danielwilczak101/Easy
 <br />
 
 ### Full example:
-This full example creates the an XOR model, trains the model and saves it.
+This full example creates the an [XOR model](https://towardsdatascience.com/how-neural-networks-solve-the-xor-problem-59763136bdd7), trains the model and saves it.
 ```Python
 from EasyNN.model import Network, ReLU, LogSoftMax
 
@@ -105,6 +105,7 @@ Parameters saved.
 
 
 ### Load Full example:
+This example is using the [XOR model](https://towardsdatascience.com/how-neural-networks-solve-the-xor-problem-59763136bdd7) example above.
 ```Python
 from EasyNN.model import Model
 import numpy as np
