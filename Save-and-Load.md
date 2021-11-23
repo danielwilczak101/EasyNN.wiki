@@ -70,19 +70,9 @@ model.callback(
     cb.ReachValidationAccuracy(limit=0.90, patience=3),
 )
 
-# Show the accuracy of the model
-model.on_validation_start(
-    cb.Printer(
-        validation_accuracy=True
-        )
-)
-
-# Print every 20 iterations.
-model.on_training_start(
-    cb.Printer(
-        iteration=True,
-        frequency=20)
-)
+# Print the accuracy and iteration count every 10 iterations.
+model.print.on_validation_start(iteration=True,accuracy=True)
+model.print.on_training_start(iteration=True, frequency=10)
 
 # Always at the end of your setup
 model.train()
