@@ -12,3 +12,27 @@
 1. Added to and restructured the Wiki Sidebar to added needed sections.
 2. Added content to the [download](https://github.com/danielwilczak101/EasyNN/wiki/Download) utility page.
 3. Added content to the [show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show) utility page.
+
+
+### Working area:
+Code that needs to be implemented.
+```Python
+
+model.plot(validation_accuracy=True, validation_loss=True, training_accuracy=True, axis="epoch")
+
+# Always at the end of your setup
+with model.save_with("xor"), model.plot_with(...):
+    model.train()
+
+model.plot()
+``` 
+
+#### Code that needs to be fixed.
+```Python
+    # Plot various metrics.
+        # Add smooth=False for plots.
+    cb.PlotValidationAccuracy(),
+    cb.PlotValidationLoss(),
+    cb.PlotTrainingAccuracy()
+
+```
