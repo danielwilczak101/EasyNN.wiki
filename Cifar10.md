@@ -55,7 +55,7 @@ from EasyNN.utilities.image.preprocess import image
 from EasyNN.utilities.download import download
 
 # Download an example image.
-download("four.jpg","https://bit.ly/31jyerQ")
+download("ship.png","https://bit.ly/31jyerQ")
 
 format_options = dict(
     grayscale=True,
