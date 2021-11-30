@@ -33,16 +33,16 @@ model.show(image)
 ## Image Parameters
 These are the current attributes that the image class allows you to modify.  
 
-**grayscale**=True / False
+**grayscale**=True / False  
 The grayscale parameter will change the image into grayscale pixels that have a rand from 0-255 of intensity.  
   
-**invert**=True / False
+**invert**=True / False  
 Inverted the colors of the image. If the pixel is white its now black for grayscale values.  
 
-**process**=True / False 
+**process**=True / False   
 Preprocess allows for noise to be removed from your image by taking the average of all the pixels and remove up to that threshold. 
 
-Example of the pixels:
+Example of the pixels:  
 ```
 Average is: 207/9 = 23
 
@@ -57,10 +57,10 @@ Image example:
 SHOW COMPARE IMAGES
 ```
 
-**contrast**= 0-255
+**contrast**= 0-255  
 Contrast will remove noise but with an amount. The higher the number the more the image will remove pixel values.   
   
-**resize**=(28, 28) - (height,width) of pixels.  
+**resize**=(28, 28) - (height,width) of pixels.    
 Change the image to a desired height and width.  
 
 **rotate**=1-4  
