@@ -22,7 +22,65 @@ model.labels = {
 }
 ```
 
+### Model:
+```Python
+from EasyNN.examples.cifar10.trained import model
 
+# Classify the an image in the dataset
+print(model.classify(image))
+```
+
+### Dataset Example:
+```Python
+from EasyNN.examples.cifar10.trained import model
+from EasyNN.examples.cifar10.data import dataset
+
+images, labels = dataset
+
+# Classify what the second image is in the dataset.
+print(model.classify(images[1]))
+```
+
+### Dataset example output:
+```
+
+```
+
+
+### Full example:
+More info can be found about [converting images](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility) in the utilities section.
+```Python
+from EasyNN.examples.cifar10.trained import model
+from EasyNN.utilities.image.preprocess import image
+from EasyNN.utilities.download import download
+
+# Download an example image.
+download("four.jpg","https://bit.ly/31jyerQ")
+
+format_options = dict(
+    grayscale=True,
+    invert=True,
+    process=True,
+    contrast=30,
+    resize=(28, 28),
+    rotate=3,
+)
+
+# Converting your image into the correct format for the mnist number dataset.
+image = image("four.jpg").format(**format_options)
+
+print(model.classify(image))
+
+model.show(image)
+```
+### Output:
+```bash
+SHIP OUTPUT
+```
+### Image output:
+<p>
+  <img width="350px" height="300px" src="https://github.com/danielwilczak101/EasyNN/blob/datasets/cifar/examples/ship.png">
+</p>
 
 
 
