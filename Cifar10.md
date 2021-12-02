@@ -88,7 +88,7 @@ Downloading - cifar10_dataset.npz:
 ship
 ```
 ### Image output:
-UPDATE TO SHOW PRE SHIP AND POST SIZING SHIP.
+Shows what the image from the internet looks like and what it becomes after being resized and processed.
 <p>
   <img src="https://github.com/danielwilczak101/EasyNN/blob/media/images/image_compare.png">
 </p>
