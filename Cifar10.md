@@ -90,7 +90,7 @@ ship
 ### Image output:
 UPDATE TO SHOW PRE SHIP AND POST SIZING SHIP.
 <p>
-  <img width="350px" height="300px" src="https://github.com/danielwilczak101/EasyNN/blob/datasets/cifar/examples/ship.png">
+  <img src="https://github.com/danielwilczak101/EasyNN/blob/media/images/image_compare.png">
 </p>
 
 
