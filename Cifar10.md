@@ -43,7 +43,13 @@ print(model.classify(images[1]))
 
 ### Dataset example output:
 ```
-
+Downloading - cifar10_parameters.npz:
+[################################] 25541/25541 - 00:00:05
+Downloading - cifar10_structure.pkl:
+[################################] 29834/29834 - 00:00:05
+Downloading - cifar10_dataset.npz:
+[################################] 165539/165539 - 00:01:04
+ship
 ```
 
 
@@ -58,20 +64,17 @@ from EasyNN.utilities.download import download
 download("ship.png","https://bit.ly/31jyerQ")
 
 format_options = dict(
-    grayscale=True,
-    invert=True,
-    process=True,
-    contrast=30,
-    resize=(28, 28),
-    rotate=3,
+    contrast=0,
+    resize=(32, 32),
+    rotate=1,
 )
 
 # Converting your image into the correct format for the mnist number dataset.
-image = image("four.jpg").format(**format_options)
+image = image("ship.png").format(**format_options)
 
 print(model.classify(image))
 
-model.show(image)
+#model.show(image)
 ```
 ### Output:
 ```bash
