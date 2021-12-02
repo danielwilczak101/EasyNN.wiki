@@ -67,20 +67,28 @@ format_options = dict(
     contrast=0,
     resize=(32, 32),
     rotate=1,
+    flatten='F'
 )
 
 # Converting your image into the correct format for the mnist number dataset.
 image = image("ship.png").format(**format_options)
 
-print(model.classify(image))
+model.show(image)
 
-#model.show(image)
+print(model.classify(image))
 ```
 ### Output:
 ```bash
-SHIP OUTPUT
+Downloading - cifar10_parameters.npz:
+[################################] 25541/25541 - 00:00:05
+Downloading - cifar10_structure.pkl:
+[################################] 26754/26754 - 00:00:05
+Downloading - cifar10_dataset.npz:
+[################################] 165539/165539 - 00:00:51
+ship
 ```
 ### Image output:
+UPDATE TO SHOW PRE SHIP AND POST SIZING SHIP.
 <p>
   <img width="350px" height="300px" src="https://github.com/danielwilczak101/EasyNN/blob/datasets/cifar/examples/ship.png">
 </p>
