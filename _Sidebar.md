@@ -13,10 +13,6 @@
   * [Callbacks](#)
   * [Save / Load](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load)
   * [Graph Training](#)
-
-### Dataset
-  * [Format](#)
-  * [Convert your Data](#)
   
 ### Image Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
