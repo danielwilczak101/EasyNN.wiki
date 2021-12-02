@@ -57,8 +57,7 @@ Ankle boot
 More info can be found about [converting images](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility) in the utilities section.
 ```Python
 from EasyNN.examples.mnist.fashion.trained import model
-from EasyNN.utilities.image.preprocess import image
-from EasyNN.utilities.download import download
+from EasyNN.utilities import Preprocess, download
 
 download("dress.jpg","https://bit.ly/3b7rsXF")
 
@@ -72,11 +71,13 @@ format_options = dict(
 )
 
 # Converting your image into the correct format for the mnist fashion dataset.
-image = image("dress.jpg").format(**format_options)
+image = Preprocess("dress.jpg").format(**format_options)
 
-print(model.classify(image))
-
+# Show the image after it has been processed.
 model.show(image)
+
+# Classify what the image is using the pretrained model.
+print(model.classify(image))
 ```
 ### Output:
 ```bash
