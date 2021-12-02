@@ -58,9 +58,11 @@ format_options = dict(
 # Converting your image into the correct format for the mnist number dataset.
 image = Preprocess("four.jpg").format(**format_options)
 
-print(model.classify(image))
-
+# Show the image after it has been processed.
 model.show(image)
+
+# Classify what the image is using the pretrained model.
+print(model.classify(image))
 ```
 ### Output:
 ```bash
