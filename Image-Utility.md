@@ -7,9 +7,8 @@ from EasyNN.utilities.image.preprocess import image
 
 ## Simple full example
 ```Python
-from EasyNN.utilities.image.preprocess import image
-from EasyNN.utilities.download import download
 from EasyNN.examples.mnist.number.trained import model
+from EasyNN.utilities import Preprocess, download
 
 # Download an example image.
 download("four.jpg","https://bit.ly/3lAJrMe")
@@ -24,7 +23,7 @@ format_options = dict(
 )
 
 # Converting your image into the correct format for the mnist number dataset.
-image = image("four.jpg").format(**format_options)
+image = Preprocess("four.jpg").format(**format_options)
 
 # Show function is tied to a model.
 model.show(image)
