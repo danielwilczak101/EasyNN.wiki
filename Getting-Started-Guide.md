@@ -81,4 +81,4 @@ Downloading - four.jpg:
   <img width="400px" height="400px" src="https://raw.githubusercontent.com/danielwilczak101/EasyNN/media/images/example_four.png">
 </p>
 
-Since you now understand the basics, try one of our other trained models or create one using our untrained model section.
+Since you now understand the basics, try one of our other trained models or create one with your data using our [untrained model section](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model).
