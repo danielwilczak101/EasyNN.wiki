@@ -21,8 +21,7 @@ This functionality can also be paired up with downloaded images that are properl
 
 ```Python
 from EasyNN.examples.mnist.fashion.trained import model
-from EasyNN.utilities.image.preprocess import image
-from EasyNN.utilities.download import download
+from EasyNN.utilities import Preprocess, download
 
 download("dress.jpg","https://bit.ly/3b7rsXF")
 
@@ -35,10 +34,14 @@ format_options = dict(
     rotate=0,
 )
 
-# Converting your image into the correct format for the MNIST fashion dataset.
-image = image("dress.jpg").format(**format_options)
+# Converting your image into the correct format for the mnist fashion dataset.
+image = Preprocess("dress.jpg").format(**format_options)
 
+# Show the image after it has been processed.
 model.show(image)
+
+# Classify what the image is using the pretrained model.
+print(model.classify(image))
 ```
 
 #### Output:
