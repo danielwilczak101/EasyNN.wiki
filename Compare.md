@@ -2,9 +2,8 @@ Compare allows users to compare their own image to that of the dataset. For the 
 
 #### To use the compare utility:
 ```Python
-from EasyNN.utilities.image.preprocess import image
+from EasyNN.utilities import Preprocess, download
 from EasyNN.utilities.image.compare import compare
-from EasyNN.utilities.download import download
 from EasyNN.examples.mnist.number.data import dataset
 
 
@@ -21,7 +20,7 @@ format_options = dict(
 )
 
 # Converting your image into the correct format for the mnist number dataset.
-image = image("four.jpg").format(**format_options)
+image = Preprocess("four.jpg").format(**format_options)
 
 # Compare our image to random dataset images.
 compare(image,dataset=dataset)
