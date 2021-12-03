@@ -63,7 +63,6 @@ from EasyNN.utilities import Preprocess, download
 download("ship.png","https://bit.ly/31jyerQ")
 
 format_options = dict(
-    contrast=0,
     resize=(32, 32),
     rotate=1,
     flatten='F'
