@@ -1,12 +1,6 @@
 ## **EasyNN runs on Python 3.9.7 or greater.**
 * If you don't already have Python installed, you can install it here: https://www.python.org/downloads/
 
-## Pip Installing
-
-* EasyNN can be easily installed using pip
-* Pip comes pre-installed with all Python versions after 2.7
-* Once pip is installed, you can run the following line in the terminal to install EasyNN:
-
 ## Installation:
 
 Run python's pip3 to install:
