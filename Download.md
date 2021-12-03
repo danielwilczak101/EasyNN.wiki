@@ -2,7 +2,7 @@ EasyNN has downloading files from the internet built into the package. Downloadi
 
 #### To use the download utility:
 ```Python
-from EasyNN.utilities.download import download
+from EasyNN.utilities import download
 
 # Save as file name / Url
 download("dress.jpg","https://bit.ly/3b7rsXF")
