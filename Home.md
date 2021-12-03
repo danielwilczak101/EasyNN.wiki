@@ -7,7 +7,7 @@ EasyNN is a python package designed to provide an easy-to-use Neural Network. Th
 Here you can learn all about the basics of getting started with EasyGA.
 * [Pip Install](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-Guide#pip-installing)
 * [Dataset Example](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-Guide#dataset-example)
-* [Internet Image Example](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-Guide#full-example)
+* [Full Example](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-Guide#full-example)
 
 ### Trained Models
 Use the trained models section to see EasyNN's datasets and pre-trained neural networks ready to run.  
