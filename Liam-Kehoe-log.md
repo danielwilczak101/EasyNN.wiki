@@ -51,3 +51,27 @@
 #### 10/26 
 * Finished SRS and SDS v2
 * Started work on sprint 2 demo
+
+### 10/27
+* Worked on Sprint 2 demo
+
+### 10/28
+* Finished Sprint 2 demo
+
+### 11/1
+* Researched different GUI applications
+
+### 11/4
+* Scrapped GUI based on PySimpleGUI package and switched to tkinter
+
+### 11/7
+* Continued rebuilding GUI
+
+### 11/8
+* Continued rebuilding GUI
+
+### 11/10
+* Continued rebuilding GUI
+
+### 11/17
+* Resumed progress on GUI
