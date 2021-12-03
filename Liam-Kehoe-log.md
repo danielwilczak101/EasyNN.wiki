@@ -75,3 +75,18 @@
 
 ### 11/17
 * Resumed progress on GUI
+
+### 11/22
+* Continued working on GUI and implementing function changing buttons
+
+### 11/23
+* Started working on final SRS and SDD
+
+### 11/30
+* Finished final SRS and SDD
+
+### 12/1
+* Started final presentation
+
+### 12/2
+* Started 3 minute video
