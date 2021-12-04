@@ -13,6 +13,15 @@
 2. Added content to the [download](https://github.com/danielwilczak101/EasyNN/wiki/Download) utility page.
 3. Added content to the [show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show) utility page.
 
+### 10/26/2021 - 12/03/2021
+1. Updated structure of EasyNN so users have an easier way to load and save models.
+2. Updated wiki on load and save.
+3. Work with jack on printing of model accuracy, loss and other key components to make it easier for the user.
+4. Fixed import structure on utilities.
+5. Fixed show function on cifar10 example.
+6. Retrained all pretrained NN's so to work with new file structure.
+7. Updated wiki navbar to bring in scope of project.
+
 
 ### Working area:
 Code that needs to be implemented.
