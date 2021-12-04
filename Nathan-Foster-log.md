@@ -66,3 +66,46 @@
 10/26 
  * Finalized work on SRS and SDS V2.
  * Started work on the presentation for Sprint 2.
+
+10/28
+ * Presented the sprint demo
+
+11/03
+ * Started work on a potential framework for a GUI
+
+11/05
+ * Was able to find a general framework for displaying graphs and charts in Python
+ * Set up that framework and toyed with some of the features
+
+11/07
+ * I implemented the GUI framework within the EasyNN package
+ * New import errors and compatibility issues arose, started dealing with those
+
+11/10
+ * Finally figured out the import issues, was able to run the sample GUI on the EasyNN package
+
+11/12
+ * Started trying to customize the GUI to have multiple screens scroll over on a button press
+
+11/14
+ * Implemented multiple screens changing on a button press
+
+11/16
+ * Started changing the GUI to have some of the models from EasyNN display
+
+11/19
+ * Was able to display one figure on the GUI, but the model was breaking
+
+11/21
+ * Started to hone in on the issues, they are much larger scale issues than expected
+ * Fixed up the SDD for final submission
+
+11/23
+ * Scrapped my GUI, as the changes would go far beyond the timeline and scope of the project
+ * Finished work on the SRS
+
+11/25-11/30
+I had a family situation come up and I took a break from school/work entirely so I wasn't able to do anything during this time.
+
+12/02
+ * Worked on the video demo and final presentation
