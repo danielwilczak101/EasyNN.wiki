@@ -12,6 +12,17 @@ name_parameters.npz
 name_structure.pkl
 ```
 
+```
+Iteration: 1780
+Iteration: 1790
+Iteration: 1800
+Iteration: 1810
+Iteration: 1820
+Iteration: 1823, Validation Accuracy: 0.9130859375
+```
+
+
+
 Click here to see a [Save full example](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load#full-example).
 
 ## Loading Model:
