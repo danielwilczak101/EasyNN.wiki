@@ -16,7 +16,16 @@ print(model.classify(image))
 
 ### Dataset Example:
 ```Python
+from EasyNN.examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.data import dataset
 
+images, labels = dataset
+
+# Classify what the second image is in the dataset.
+print(model.classify(images[0]))
+
+# Show the image.
+model.show(images[0])
 ```
 
 ### Dataset example output:
