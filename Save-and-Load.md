@@ -13,9 +13,8 @@ name_structure.pkl
 ```
 
 ```Python
-# Print the accuracy and iteration count every 10 iterations.
-model.print.on_validation_start(iteration=True,accuracy=True)
-model.print.on_training_start(iteration=True, frequency=10)
+# Always at the end of your setup
+model.train()
 ```
 
 
