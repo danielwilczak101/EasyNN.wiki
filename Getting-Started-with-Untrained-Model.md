@@ -55,7 +55,8 @@ model.train()
 image = images[0]
 # Classify the image.
 print(model.classify(image))
-```Make sure the model is saved for future use, so that it does not need to be re-trained again.
+```
+Make sure the model is saved for future use, so that it does not need to be re-trained again.
 ```python
 # Save the model.
 model.save("mnist_numbers")
