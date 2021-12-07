@@ -13,11 +13,8 @@ name_structure.pkl
 ```
 
 ```Python
-# Set the models labels
-model.labels = {
-    0: 0,
-    1: 1
-}
+# Set your models data
+model.training.data = (data, labels)
 ```
 
 
