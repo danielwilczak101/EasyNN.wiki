@@ -13,12 +13,8 @@ name_structure.pkl
 ```
 
 ```Python
-# Plot the progress.
-model.callback(
-    cb.PlotTrainingAccuracy(),
-    cb.PlotValidationLoss(),
-    cb.PlotTrainingAccuracy(),
-    )
+# Compare our image to random dataset images.
+compare(image,dataset=dataset)
 ```
 
 
