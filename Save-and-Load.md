@@ -13,8 +13,12 @@ name_structure.pkl
 ```
 
 ```Python
-# Always at the end of your setup
-model.train()
+# Set when to terminate point. Training will end once your
+# validation accuracy hits above 90% two times.
+model.callback(
+    cb.ReachValidationAccuracy(limit=0.90, patience=2),
+)
+
 ```
 
 
