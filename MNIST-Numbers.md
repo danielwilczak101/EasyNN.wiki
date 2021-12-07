@@ -20,7 +20,11 @@ from EasyNN.examples.mnist.number.data import dataset
 
 # Dataset given in easy to use numpy arrays.
 images, labels = dataset
+
+print(images[0])
 ```
+
+
 
 ### Dataset example output:
 ```
