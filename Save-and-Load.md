@@ -13,12 +13,12 @@ name_structure.pkl
 ```
 
 ```Python
-# Set when to terminate point. Training will end once your
-# validation accuracy hits above 90% two times.
+# Plot the progress.
 model.callback(
-    cb.ReachValidationAccuracy(limit=0.90, patience=2),
-)
-
+    cb.PlotTrainingAccuracy(),
+    cb.PlotValidationLoss(),
+    cb.PlotTrainingAccuracy(),
+    )
 ```
 
 
