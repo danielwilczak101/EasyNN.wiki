@@ -39,6 +39,9 @@ images, labels = dataset
 
 # Classify what the second image is in the dataset.
 print(model.classify(images[0]))
+
+# Show the image.
+model.show(images[0])
 ```
 
 ### Dataset example output:
