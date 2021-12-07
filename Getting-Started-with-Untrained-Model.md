@@ -35,7 +35,7 @@ model.print.on_training_start(iteration=True, accuracy=True, frequency=20)
 
 In order to train the model to some dataset, we need to set the dataset first. This can be done by simply setting the `training.data`.
 ```python
-from EasyNN.examples.mnist.numbers.data import dataset
+from EasyNN.examples.mnist.number.data import dataset
 
 # Dataset format:
 images = dataset[0]
