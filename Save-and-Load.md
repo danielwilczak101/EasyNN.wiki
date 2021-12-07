@@ -13,11 +13,11 @@ name_structure.pkl
 ```
 
 ```Python
-# Create the Neural Network Model.
-model = Network(
-    16, ReLU,
-    2, LogSoftMax,
-)
+# Set the models labels
+model.labels = {
+    0: 0,
+    1: 1
+}
 ```
 
 
