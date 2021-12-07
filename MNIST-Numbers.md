@@ -17,7 +17,6 @@ print(model.classify(image))
 ### Dataset Example:
 ```
 [################################] 11221/11221 - 00:00:01
-danielwilczak@Daniels-MacBook-Pro Desktop % py test.py
 [  0   0   0   0   0   ... 253 253 253 244 133  ...   0   0]
 ```
 
