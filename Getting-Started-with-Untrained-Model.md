@@ -10,7 +10,7 @@ Lets talk about how to make an untrained model.
 
 A model has to be first created. A dense network is simple enough to create. For classifying an input and getting probability outputs, `LogSoftMax` should be used for the last layer. In the following example, a network with an initial layer of 256 nodes, followed by the `ReLU` activation function, 256 more nodes, another `ReLU`, and finally 10 `LogSoftMax` outputs is given below.
 ```python
-from EasyNN import LogSoftMax, Network, ReLU
+from EasyNN.model import LogSoftMax, Network, ReLU
 
 model = Network(256, ReLU, 256, ReLU, 10, LogSoftMax)
 ```
