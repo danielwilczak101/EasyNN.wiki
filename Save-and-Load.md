@@ -12,13 +12,15 @@ name_parameters.npz
 name_structure.pkl
 ```
 
-```
-Iteration: 1780
-Iteration: 1790
-Iteration: 1800
-Iteration: 1810
-Iteration: 1820
-Iteration: 1823, Validation Accuracy: 0.9130859375
+```Python
+# Create the mnist model.
+model = Network(
+    Normalize(1e-6),
+    Randomize(0.3), 1024, ReLU,
+    Randomize(0.2), 256, ReLU,
+    Randomize(0.1), 256, ReLU,
+    Randomize(0.03), 10,  LogSoftMax
+)
 ```
 
 
