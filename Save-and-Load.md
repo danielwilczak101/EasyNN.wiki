@@ -13,13 +13,10 @@ name_structure.pkl
 ```
 
 ```Python
-# Create the mnist model.
+# Create the Neural Network Model.
 model = Network(
-    Normalize(1e-6),
-    Randomize(0.3), 1024, ReLU,
-    Randomize(0.2), 256, ReLU,
-    Randomize(0.1), 256, ReLU,
-    Randomize(0.03), 10,  LogSoftMax
+    16, ReLU,
+    2, LogSoftMax,
 )
 ```
 
