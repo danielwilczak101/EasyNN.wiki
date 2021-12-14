@@ -9,8 +9,8 @@
 
 ### Untrained Model
   * [Getting Started Guide](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model)
-  * [Attributes](#)
-  * [Callbacks](#)
+  * [Attributes](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model#2-customizing-attributes)
+  * [Callbacks](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model#3-customizing-callbacks)
   * [Save / Load](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load)
   * [Graph Training](#)
   
