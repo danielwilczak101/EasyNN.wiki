@@ -1,4 +1,3 @@
-### Full example:
 This full example creates the an [XOR model](https://towardsdatascience.com/how-neural-networks-solve-the-xor-problem-59763136bdd7), trains the model and saves it.
 ```Python
 from EasyNN.model import Network, ReLU, LogSoftMax
