@@ -33,13 +33,13 @@ Opens browser and downloads 5 images of dog and put it into a folder named "my_n
 
 ### Function parameters:
     
-search_term: The term you want to scrape google images for.  
+**search_term:** The term you want to scrape google images for.  
 
-count: Number of image to scrape from google.  
+**count:** Number of image to scrape from google.  
 
-driver_path: Defaulted to the path where the python file is executed.  
+**driver_path:** Defaulted to the path where the python file is executed.  
 
-target_path: Creates a directory with target_path name and puts all the images inside here.  
+**target_path:** Creates a directory with target_path name and puts all the images inside here.  
 
-Return:
-    Images folder with sub folder of the search term with images inside of there.
+### Return:
+Images folder with sub folder of the search term with images inside of there.
