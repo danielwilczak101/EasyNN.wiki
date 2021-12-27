@@ -35,7 +35,7 @@ print(labels.shape)
 ```
 
 ### Full Usable Example:
-Using the EasyNN google scrape feature we'll download 10 images of dogs and 10 cat images and transform them into a dataset.
+Using the [EasyNN google scrape feature](https://github.com/danielwilczak101/EasyNN/wiki/Scraping-Google-Images) we'll download 10 images of dogs and 10 cat images and transform them into a dataset.
 ```Python
 from EasyNN.utilities.data.load import load
 from EasyNN.utilities.create import create_image_dataset
