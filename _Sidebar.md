@@ -21,7 +21,7 @@
   * [Show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show)
 
 ### Dataset Utilities
-  * [Create from Images](#)
+  * [Create from Images](https://github.com/danielwilczak101/EasyNN/wiki/Create-Dataset-from-Images)
   * [Create from Excel](#)
 
 ### General Utilities
