@@ -22,7 +22,7 @@
 
 ### Dataset Utilities
   * [Create from Images](https://github.com/danielwilczak101/EasyNN/wiki/Create-Dataset-from-Images)
-  * [Create from Excel](#)
+  * [Create from Excel](https://github.com/danielwilczak101/EasyNN/wiki/Create-Dataset-from-Excel-File)
 
 ### General Utilities
   * [Download](https://github.com/danielwilczak101/EasyNN/wiki/Download)
