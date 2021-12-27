@@ -13,7 +13,7 @@
   * [Callbacks](https://github.com/danielwilczak101/EasyNN/wiki/Getting-Started-with-Untrained-Model#3-customizing-callbacks)
   * [Save / Load](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load)
   * [Graph Training](#)
-  * [Full Example](#)
+  * [Full Example](https://github.com/danielwilczak101/EasyNN/wiki/Untrained-Full-Example)
   
 ### Image Utilities
   * [Image](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utility)
@@ -21,8 +21,8 @@
   * [Show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show)
 
 ### Dataset Utilities
-  * [Create from Images]()
-  * [Create from Excel]()
+  * [Create from Images](#)
+  * [Create from Excel](#)
 
 ### General Utilities
   * [Download](https://github.com/danielwilczak101/EasyNN/wiki/Download)
