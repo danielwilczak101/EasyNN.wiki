@@ -30,7 +30,7 @@ Opens browser and downloads 5 images of dog and put it into a folder named "my_n
         
         https://chromedriver.chromium.org/downloads
 
-        Download your corresponding ChromeDriver from the link provided for your main
+        3. Download your corresponding ChromeDriver from the link provided for your main
         version and put the executable into the same folder as your python file.
 
 ### Function parameters:
