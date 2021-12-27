@@ -24,7 +24,7 @@ model.show(images[2])
 
 
 
-Click here to see a [Save full example](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load#full-example).
+Click here to see a [Save full example](https://github.com/danielwilczak101/EasyNN/wiki/Untrained-Full-Example).
 
 ## Loading Model:
 To load a model its only two lines. Importing the base model class and loading your saved model by using its name.
@@ -34,5 +34,5 @@ from EasyNN.model import Model
 model = Model.load("name")
 ```
 
-Click here to see a [Load full example](https://github.com/danielwilczak101/EasyNN/wiki/Save-and-Load#full-example).
+Click here to see a [Load full example](https://github.com/danielwilczak101/EasyNN/wiki/Untrained-Full-Example#loading-trainedsaved-model-example).
 
