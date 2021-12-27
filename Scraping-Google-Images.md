@@ -2,18 +2,18 @@ Used for scraping images from google using the chromedriver.** Please read the [
 
 ### Examples:
 ```Python
-from EasyNN.scrape.scrape import scrape_google
+from EasyNN.utilities.scrape import scrape_google
 scrape_google("dog")
 ```
 Opens browser and downloads 5 images of dogs and puts the into images folder.
 ```Python
-from EasyNN.scrape.scrape import scrape_google
+from EasyNN.utilities.scrape import scrape_google
 scrape_google("dog", count=100)
 ```
 Opens browser and downloads 100 images of dog.
 
 ```Python
-from EasyNN.scrape.scrape import scrape_google
+from EasyNN.utilities.scrape import scrape_google
 scrape_google("dog", target_path='./my_new_folder')
 ```
 Opens browser and downloads 5 images of dog and put it into a folder named "my_new_folder".
