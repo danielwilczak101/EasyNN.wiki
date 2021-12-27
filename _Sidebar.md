@@ -19,6 +19,10 @@
   * [Compare](https://github.com/danielwilczak101/EasyNN/wiki/Compare)
   * [Show](https://github.com/danielwilczak101/EasyNN/wiki/Image-Utilitie-Show)
 
+### Dataset Utilities
+  * [Create from Images]()
+  * [Create from Excel]()
+
 ### General Utilities
   * [Download](https://github.com/danielwilczak101/EasyNN/wiki/Download)
   * [Scraping Google Images](https://github.com/danielwilczak101/EasyNN/wiki/Scraping-Google-Images)
