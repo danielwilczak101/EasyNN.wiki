@@ -15,7 +15,7 @@ print(model.classify(image))
 ```
 
 ### Dataset Example:
-```
+```Python
 from EasyNN.examples.mnist.number.trained import model
 from EasyNN.examples.mnist.number.data import dataset
 
