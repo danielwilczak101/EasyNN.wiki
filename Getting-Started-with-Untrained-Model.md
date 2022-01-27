@@ -4,7 +4,12 @@ A model has to be first created. A dense network is simple enough to create. For
 ```python
 from EasyNN.model import LogSoftMax, Network, ReLU
 
-model = Network(256, ReLU, 256, ReLU, 10, LogSoftMax)
+# ENN - Enumerated Neural Network structure.
+# Number of models - 10
+# CNetwork - Convolutional Neural Network.
+# Size of first layer - 256
+# Activation function - Relu
+model = ENN(10,CNetwork(256, ReLU, 256, ReLU, 10, LogSoftMax))
 ```
 
 ### 2. Customizing attributes.
