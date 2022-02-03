@@ -1,15 +1,10 @@
 ### 1. Setting up the model structure.
 
 A model has to be first created. A dense network is simple enough to create. For classifying an input and getting probability outputs, `LogSoftMax` should be used for the last layer. In the following example, a network with an initial layer of 256 nodes, followed by the `ReLU` activation function, 256 more nodes, another `ReLU`, and finally 10 `LogSoftMax` outputs is given below.
+
 ```python
 from EasyNN.model import LogSoftMax, Network, ReLU
-
-# ENN - Enumerated Neural Network structure.
-# Number of models - 10
-# CNetwork - Convolutional Neural Network.
-# Size of first layer - 256
-# Activation function - Relu
-model = ENN(10,CNetwork(256, ReLU, 256, ReLU, 10, LogSoftMax))
+model = Network(256, ReLU, 256, ReLU, 10, LogSoftMax)
 ```
 
 ### 2. Customizing attributes.
