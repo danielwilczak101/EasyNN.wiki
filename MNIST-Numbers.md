@@ -8,7 +8,7 @@ The MNIST dataset is an acronym that stands for the Modified National Institute 
 
 ### Model:
 ```Python
-from EasyTensorFlow.examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.trained import model
 
 # Classify the an image in the dataset
 print(model.classify(image))
@@ -16,8 +16,8 @@ print(model.classify(image))
 
 ### Dataset Example:
 ```Python
-from EasyTensorFlow.examples.mnist.number.trained import model
-from EasyTensorFlow.examples.mnist.number.data import dataset
+from EasyNN.examples.mnist.number.trained import model
+from EasyNN.examples.mnist.number.data import dataset
 
 images, labels = dataset
 
