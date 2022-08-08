@@ -1,6 +1,4 @@
-Used for scraping images from google using the chromedriver.   
-
-**Please read the** [requirements](https://github.com/danielwilczak101/EasyNN/wiki/Scraping-Google-Images#requirement) **for this to work. You will need to download your version of chromedriver for this to work.**
+Let EasyNN help you create a collection of images for your dataset.
 
 ### Examples:
 ```Python
