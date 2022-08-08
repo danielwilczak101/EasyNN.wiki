@@ -27,10 +27,3 @@
 ### General Utilities
   * [Download](https://github.com/danielwilczak101/EasyNN/wiki/Download)
   * [Google Images](https://github.com/danielwilczak101/EasyNN/wiki/Scraping-Google-Images)
-
-
-### Engineering Notebooks
-  * [Daniel Wilczak](https://github.com/danielwilczak101/EasyNN/wiki/Daniel-Wilczak-Log)
-  * [Jack Nguyen](https://github.com/danielwilczak101/EasyNN/wiki/Jack-Nguyen-log)
-  * [Liam Kehoe](https://github.com/danielwilczak101/EasyNN/wiki/Liam-Kehoe-log)
-  * [Nathan Foster](https://github.com/danielwilczak101/EasyNN/wiki/Nathan-Foster-log)
